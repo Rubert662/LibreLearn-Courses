@@ -1,10 +1,10 @@
 # LibreLearn Community Courses
 
-Welcome to the official zero-server community course directory for **[LibreLearn](https://github.com/Tikeape/LibreLearn)**!
+Welcome to the official zero-server community course directory for **[LibreLearn](https://github.com/Rubert662/LibreLearn)**!
 
 Every course in `courses/` is pure JSON validated automatically by GitHub Actions and published to GitHub Pages:
-- **Catalog Manifest:** https://tikeape.github.io/LibreLearn-Courses/index.json
-- **Browse Online:** https://tikeape.github.io/LibreLearn-Courses/
+- **Catalog Manifest:** https://rubert662.github.io/LibreLearn-Courses/index.json
+- **Browse Online:** https://rubert662.github.io/LibreLearn-Courses/
 
 ---
 
