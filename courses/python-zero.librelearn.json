@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
   "id": "python-zero",
-  "title": "Python From Zero",
+  "title": "Python",
   "shortTitle": "Python",
   "tagline": "Predict code output, fix blanks & build mental models fast.",
   "description": "Learn Python interactively without dry 40-minute lectures. Predict outputs, fill syntax blanks, reorder logic steps, and master variables, loops, and functions.",
