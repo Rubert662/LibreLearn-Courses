@@ -1,0 +1,392 @@
+{
+  "schemaVersion": "1.0",
+  "id": "python-zero",
+  "title": "Python From Zero",
+  "shortTitle": "Python",
+  "tagline": "Predict code output, fix blanks & build mental models fast.",
+  "description": "Learn Python interactively without dry 40-minute lectures. Predict outputs, fill syntax blanks, reorder logic steps, and master variables, loops, and functions.",
+  "topic": "coding",
+  "icon": "🐍",
+  "mascot": "byte",
+  "theme": "purple",
+  "level": "Beginner",
+  "estMinPerNode": 7,
+  "niche": false,
+  "tags": ["Coding Core", "Interactive", "Zero Setup"],
+  "author": "LibreLearn Core",
+  "version": "1.1.0",
+  "mechanics": {},
+  "guide": [
+    {
+      "title": "Trace Before You Run",
+      "body": "Great programmers read code line by line from top to bottom and track what each variable holds."
+    },
+    {
+      "title": "Indentation Matters",
+      "body": "Python uses 4 spaces of indentation—not curly braces—to group code inside if-statements, loops, and functions."
+    },
+    {
+      "title": "Zero-Based Indexing",
+      "body": "The first item of any Python list is at index 0, not 1!"
+    }
+  ],
+  "units": [
+    {
+      "id": "py-u1",
+      "title": "Unit 1: Variables & Decisions",
+      "desc": "Store values, format f-strings, and branch logic with if/else.",
+      "nodes": [
+        {
+          "id": "py-1-1",
+          "title": "Variables & Types",
+          "type": "lesson",
+          "icon": "📦",
+          "xp": 30,
+          "estMin": 6,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "py-1-1-s1",
+              "type": "flashcard_concept",
+              "badge": "Core Concept",
+              "title": "Variables Are Labeled Boxes",
+              "body": "In Python, `=` assigns a value on the right into the name on the left. Strings live in quotes; integers don't.",
+              "highlight": "xp = 50   |   hero = \"Byte\"",
+              "glossary": {
+                "int": "Whole number (no decimal)",
+                "str": "Text inside quotes",
+                "bool": "True or False logic flag"
+              },
+              "bullets": [
+                "int: whole numbers like 42 or -7",
+                "str: text inside quotes like \"hello\"",
+                "bool: True or False (capitalized!)"
+              ],
+              "mascotSpeech": "Let's trace some real Python snippets together!"
+            },
+            {
+              "id": "py-1-1-s2",
+              "type": "code_predict",
+              "prompt": "What does this snippet print?",
+              "language": "python",
+              "code": "score = 10\nscore = score + 5\nprint(score)",
+              "options": [
+                { "id": "a", "label": "10" },
+                { "id": "b", "label": "15" },
+                { "id": "c", "label": "score + 5" }
+              ],
+              "correctOptionId": "b",
+              "explanation": "Line 2 takes the old `score` (10), adds 5, and stores 15 back into `score`."
+            },
+            {
+              "id": "py-1-1-s3",
+              "type": "fill_blank",
+              "prompt": "Complete the f-string so it prints: Level 3",
+              "template": "lvl = 3\nprint(f\"Level ___\")",
+              "choices": ["{lvl}", "lvl", "[lvl]", "$lvl"],
+              "acceptedAnswers": ["{lvl}"],
+              "codeStyle": true,
+              "explanation": "Inside an f-string (`f\"...\"`), wrap variables in curly braces `{lvl}`."
+            },
+            {
+              "id": "py-1-1-s4",
+              "type": "match_pairs",
+              "prompt": "Match each Python value to its data type",
+              "pairs": [
+                { "id": "t1", "left": "42", "right": "int" },
+                { "id": "t2", "left": "\"LibreLearn\"", "right": "str" },
+                { "id": "t3", "left": "True", "right": "bool" },
+                { "id": "t4", "left": "3.14", "right": "float" }
+              ],
+              "explanation": "Knowing types prevents 80% of beginner bugs in Python."
+            }
+          ]
+        },
+        {
+          "id": "py-1-2",
+          "title": "If / Elif / Else Branching",
+          "type": "lesson",
+          "icon": "🔀",
+          "xp": 35,
+          "estMin": 6,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "py-1-2-s0",
+              "type": "flashcard_concept",
+              "badge": "Control Flow",
+              "title": "Decision Branches with if / elif / else",
+              "body": "Python evaluates conditions from top to bottom and runs ONLY the first branch that evaluates to True.",
+              "highlight": "if ... :  →  elif ... :  →  else:",
+              "glossary": {
+                "elif": "Short for 'else if' — checks another condition",
+                "==": "Comparison operator: checks if two values are equal"
+              },
+              "bullets": [
+                "Use `==` to compare values, `=` to assign",
+                "Indent every line inside a branch by 4 spaces",
+                "`else:` catches everything when prior conditions are False"
+              ]
+            },
+            {
+              "id": "py-1-2-s1",
+              "type": "code_predict",
+              "prompt": "What will be printed?",
+              "language": "python",
+              "code": "energy = 20\nif energy >= 50:\n    print(\"Sprint\")\nelif energy >= 15:\n    print(\"Walk\")\nelse:\n    print(\"Rest\")",
+              "options": [
+                { "id": "a", "label": "Sprint" },
+                { "id": "b", "label": "Walk" },
+                { "id": "c", "label": "Rest" }
+              ],
+              "correctOptionId": "b",
+              "explanation": "20 is not >= 50, so Python checks `elif energy >= 15` (True!) and prints `Walk`."
+            },
+            {
+              "id": "py-1-2-s2",
+              "type": "fill_blank",
+              "prompt": "Check if two numbers are equal",
+              "template": "if lives ___ 0:\n    print(\"Game Over\")",
+              "choices": ["==", "=", "===", ":="],
+              "acceptedAnswers": ["=="],
+              "codeStyle": true,
+              "explanation": "`=` assigns a value; `==` compares two values for equality."
+            },
+            {
+              "id": "py-1-2-s3",
+              "type": "multiple_choice",
+              "prompt": "Which operator means 'not equal' in Python?",
+              "options": [
+                { "id": "a", "label": "!=" },
+                { "id": "b", "label": "<>" },
+                { "id": "c", "label": "not=" }
+              ],
+              "correctOptionId": "a",
+              "explanation": "`!=` checks if two values are different in Python."
+            }
+          ]
+        },
+        {
+          "id": "py-1-3",
+          "title": "Unit 1 Boss: Password Gate",
+          "type": "boss",
+          "icon": "🔐",
+          "xp": 55,
+          "estMin": 7,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "py-1-3-s1",
+              "type": "reorder",
+              "prompt": "Order the lines to build a valid age-check gate",
+              "items": [
+                { "id": "l3", "label": "    print(\"Welcome!\")" },
+                { "id": "l1", "label": "age = 19" },
+                { "id": "l2", "label": "if age >= 18:" }
+              ],
+              "correctOrder": ["l1", "l2", "l3"],
+              "explanation": "Define `age`, check `if age >= 18:`, then indent the `print` line underneath!"
+            },
+            {
+              "id": "py-1-3-s2",
+              "type": "code_predict",
+              "prompt": "Trace carefully: What prints?",
+              "language": "python",
+              "code": "is_admin = False\nhas_key = True\nif is_admin and has_key:\n    print(\"Vault Open\")\nelse:\n    print(\"Locked\")",
+              "options": [
+                { "id": "a", "label": "Vault Open" },
+                { "id": "b", "label": "Locked" }
+              ],
+              "correctOptionId": "b",
+              "explanation": "`and` requires BOTH sides to be True. Since `is_admin` is False, it runs `else`."
+            },
+            {
+              "id": "py-1-3-s3",
+              "type": "type_answer",
+              "prompt": "What keyword starts an alternate condition after `if` in Python?",
+              "placeholder": "4 letters...",
+              "acceptedAnswers": ["elif"],
+              "explanation": "Python shortens 'else if' to the 4-letter keyword `elif`!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "py-u2",
+      "title": "Unit 2: Lists, Loops & Functions",
+      "desc": "Repeat actions cleanly and wrap reusable logic into functions.",
+      "nodes": [
+        {
+          "id": "py-2-1",
+          "title": "Lists & Zero-Indexing",
+          "type": "lesson",
+          "icon": "📋",
+          "xp": 35,
+          "estMin": 6,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "py-2-1-s0",
+              "type": "flashcard_concept",
+              "badge": "Data Structures",
+              "title": "Lists Start Counting at Zero",
+              "body": "A Python list stores items inside square brackets `[...]`. The very first item sits at index `0`, the second at `1`, and `.append()` adds new items to the end.",
+              "highlight": "items[0] → first   |   items.append(x)",
+              "glossary": {
+                "append": "Adds an item to the end of a list",
+                "len": "Returns how many items are in a list"
+              },
+              "bullets": [
+                "`items[0]` grabs the first item",
+                "`items.append(\"bow\")` adds to the end",
+                "`len(items)` returns the count"
+              ]
+            },
+            {
+              "id": "py-2-1-s1",
+              "type": "code_predict",
+              "prompt": "What does `items[1]` return?",
+              "language": "python",
+              "code": "items = [\"sword\", \"shield\", \"potion\"]\nprint(items[1])",
+              "options": [
+                { "id": "a", "label": "sword" },
+                { "id": "b", "label": "shield" },
+                { "id": "c", "label": "potion" }
+              ],
+              "correctOptionId": "b",
+              "explanation": "Index 0 is `\"sword\"`, so index 1 is `\"shield\"`!"
+            },
+            {
+              "id": "py-2-1-s2",
+              "type": "fill_blank",
+              "prompt": "Add \"bow\" to the end of `items`",
+              "template": "items.___(\"bow\")",
+              "choices": ["append", "push", "add", "insert"],
+              "acceptedAnswers": ["append"],
+              "codeStyle": true,
+              "explanation": "Lists in Python use `.append(value)` to add an element to the end."
+            },
+            {
+              "id": "py-2-1-s3",
+              "type": "type_answer",
+              "prompt": "What does `len([10, 20, 30, 40])` return?",
+              "acceptedAnswers": ["4"],
+              "explanation": "`len()` counts the 4 elements in the list."
+            }
+          ]
+        },
+        {
+          "id": "py-2-2",
+          "title": "For Loops & Range",
+          "type": "lesson",
+          "icon": "🔁",
+          "xp": 40,
+          "estMin": 7,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "py-2-2-s0",
+              "type": "flashcard_concept",
+              "badge": "Loops",
+              "title": "Repeating Work with for & range()",
+              "body": "`for item in list:` visits each element once. `range(n)` generates numbers from `0` up to `n - 1`.",
+              "highlight": "for i in range(3):  →  0, 1, 2",
+              "glossary": {
+                "range": "Generates a sequence of integers starting at 0"
+              },
+              "bullets": [
+                "`for x in [2, 4, 6]:` loops over values directly",
+                "`range(3)` produces 0, 1, 2 (stops before 3!)",
+                "`total += n` adds `n` into `total`"
+              ]
+            },
+            {
+              "id": "py-2-2-s1",
+              "type": "code_predict",
+              "prompt": "What is the final value of `total`?",
+              "language": "python",
+              "code": "total = 0\nfor n in [2, 4, 6]:\n    total += n\nprint(total)",
+              "options": [
+                { "id": "a", "label": "6" },
+                { "id": "b", "label": "10" },
+                { "id": "c", "label": "12" }
+              ],
+              "correctOptionId": "c",
+              "explanation": "The loop accumulates 2 + 4 + 6 = 12!"
+            },
+            {
+              "id": "py-2-2-s2",
+              "type": "multiple_choice",
+              "prompt": "What numbers does `range(3)` produce?",
+              "options": [
+                { "id": "a", "label": "1, 2, 3" },
+                { "id": "b", "label": "0, 1, 2" },
+                { "id": "c", "label": "0, 1, 2, 3" }
+              ],
+              "correctOptionId": "b",
+              "explanation": "`range(3)` starts at 0 and stops BEFORE 3: 0, 1, 2."
+            },
+            {
+              "id": "py-2-2-s3",
+              "type": "fill_blank",
+              "prompt": "Loop over every `city` in `cities`",
+              "template": "___ city in cities:\n    print(city)",
+              "choices": ["for", "loop", "each", "while"],
+              "acceptedAnswers": ["for"],
+              "codeStyle": true,
+              "explanation": "`for item in collection:` iterates through every item cleanly."
+            }
+          ]
+        },
+        {
+          "id": "py-2-3",
+          "title": "Unit 2 Boss: Function Forge",
+          "type": "boss",
+          "icon": "🏆",
+          "xp": 70,
+          "estMin": 8,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "py-2-3-s1",
+              "type": "fill_blank",
+              "prompt": "Define a function named `double`",
+              "template": "___ double(x):\n    return x * 2",
+              "choices": ["def", "func", "function", "fn"],
+              "acceptedAnswers": ["def"],
+              "codeStyle": true,
+              "explanation": "Python defines reusable functions with the `def` keyword!"
+            },
+            {
+              "id": "py-2-3-s2",
+              "type": "code_predict",
+              "prompt": "What does this function call output?",
+              "language": "python",
+              "code": "def boost(x, mult=2):\n    return x * mult\n\nprint(boost(5) + boost(3, 3))",
+              "options": [
+                { "id": "a", "label": "16" },
+                { "id": "b", "label": "19" },
+                { "id": "c", "label": "21" }
+              ],
+              "correctOptionId": "b",
+              "explanation": "`boost(5)` uses default `mult=2` (10). `boost(3, 3)` returns 9. 10 + 9 = 19!"
+            },
+            {
+              "id": "py-2-3-s3",
+              "type": "reorder",
+              "prompt": "Put these lines in order to define and call `greet()`",
+              "items": [
+                { "id": "f3", "label": "print(greet(\"Ada\"))" },
+                { "id": "f1", "label": "def greet(name):" },
+                { "id": "f2", "label": "    return f\"Hi {name}\"" }
+              ],
+              "correctOrder": ["f1", "f2", "f3"],
+              "explanation": "Always define (`def`) the function before calling it!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

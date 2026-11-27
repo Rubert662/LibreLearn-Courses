@@ -1,0 +1,943 @@
+{
+  "schemaVersion": "1.0",
+  "id": "vtaper",
+  "title": "Sculpt the V-Taper",
+  "shortTitle": "V-Taper",
+  "tagline": "Wide side delts, flared lats & a tight athletic waist.",
+  "description": "Build capped shoulders, flared upper lats, and a braced athletic waist in focused 6–9 minute daily nodes with smart recovery guardrails and adaptive rep scaling.",
+  "topic": "fitness",
+  "icon": "🔺",
+  "mascot": "reppy",
+  "theme": "blue",
+  "level": "Beginner",
+  "estMinPerNode": 7,
+  "niche": true,
+  "tags": ["Body Target", "Under 3/day", "Adaptive"],
+  "author": "OpenLearn Core",
+  "version": "1.0.0",
+  "mechanics": {
+    "dailyGuardrail": {
+      "enabled": true,
+      "idealMax": 2,
+      "warnAt": 2,
+      "label": "Daily Recovery",
+      "reason": "Muscles grow while you rest and recover — 1 to 2 focused nodes per day is the sweet spot. Pushing 3+ nodes fatigues joints and slows gains."
+    },
+    "variants": [
+      { "id": "bodyweight", "label": "Bodyweight Only", "icon": "🏠", "subtitle": "Floor, chair, towel & wall" },
+      { "id": "dumbbells", "label": "Dumbbells / Bands", "icon": "🏋️", "subtitle": "Weighted hypertrophy moves" }
+    ],
+    "adaptiveDifficulty": {
+      "enabled": true,
+      "min": 0.6,
+      "max": 1.8,
+      "default": 1.0
+    }
+  },
+  "guide": [
+    {
+      "title": "Why the V-Taper Works",
+      "body": "The V-shape comes from 3 things: capped side delts (width), upper lats (flare), and deep core bracing (tighter waist). No marathon workouts needed."
+    },
+    {
+      "title": "Quality Over Ego Reps",
+      "body": "Shoulders and lats respond best to crisp tension and slow lowering (2–3 seconds down). Swinging momentum steals your gains."
+    },
+    {
+      "title": "Keep It Under 3 Nodes/Day",
+      "body": "Side delts recover fairly fast, but your shoulder joints and lats still need sleep to actually grow wider. 1–2 nodes/day is the goldmine."
+    },
+    {
+      "title": "Mind-Muscle Secret",
+      "body": "On rows and pulls, drive your elbows toward your back pockets instead of pulling with your hands."
+    }
+  ],
+  "units": [
+    {
+      "id": "vt-u1",
+      "title": "Unit 1: Shoulder Width Ignition",
+      "desc": "Build side-delt caps & wake up your upper back posture.",
+      "guidebook": [
+        {
+          "title": "Side Delts Create Width",
+          "body": "Lead with your elbows on lateral raises and keep your traps relaxed down away from your ears."
+        },
+        {
+          "title": "Hollow Waist Bracing",
+          "body": "Pulling your ribs down and bracing your deep transverse abs visually narrows your waist."
+        }
+      ],
+      "nodes": [
+        {
+          "id": "vt-1-1",
+          "title": "Side Delt Wake-Up",
+          "type": "lesson",
+          "icon": "⚡",
+          "xp": 30,
+          "estMin": 6,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "vt-1-1-s1",
+              "type": "workout_checkin",
+              "muscle": "Side Delts",
+              "mode": "reps",
+              "baseVal": 14,
+              "sets": 2,
+              "tempo": "2s up • 2s down",
+              "defaultVariant": {
+                "name": "Wall Slide Scapular Press",
+                "cues": [
+                  "Stand with back, elbows & wrists flat against a wall.",
+                  "Slide arms up into a Y while keeping ribs tucked down.",
+                  "Feel the side & rear shoulders burn as you pull elbows down."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Seated Lateral Raises",
+                  "cues": [
+                    "Slight bend in elbows, lead with your pinkies level (not tilted up).",
+                    "Raise arms to shoulder height—no shrugging traps.",
+                    "Lower slowly for a full 2 seconds to keep constant tension."
+                  ]
+                }
+              },
+              "regression": "Lighten the weight or bend elbows to 90 degrees for shorter leverage."
+            },
+            {
+              "id": "vt-1-1-s2",
+              "type": "workout_checkin",
+              "muscle": "Delts & Posture",
+              "mode": "time",
+              "baseVal": 30,
+              "sets": 2,
+              "tempo": "Steady push",
+              "defaultVariant": {
+                "name": "Incline Pike Hold",
+                "cues": [
+                  "Hands on floor or sturdy chair, hips high in an inverted V.",
+                  "Press firmly through your palms to lock shoulders away from ears.",
+                  "Hold steady while breathing smoothly through your nose."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Bent-Over Rear Delt Flyes",
+                  "cues": [
+                    "Hinge hips back 45 degrees with a flat back.",
+                    "Sweep arms out wide squeezing between your shoulder blades.",
+                    "Hold at the top for 1 beat before lowering gently."
+                  ]
+                }
+              },
+              "regression": "Put hands on a higher surface (desk or counter) to reduce shoulder load."
+            },
+            {
+              "id": "vt-1-1-s3",
+              "type": "workout_checkin",
+              "muscle": "3D Shoulders",
+              "mode": "reps",
+              "baseVal": 10,
+              "sets": 2,
+              "tempo": "Controlled",
+              "defaultVariant": {
+                "name": "Prone Y-T-W Swimmers",
+                "cues": [
+                  "Lie face down, lift chest 2 inches off floor.",
+                  "Sweep arms from Y (overhead) to T (sides) to W (squeezed back).",
+                  "Keep thumbs pointed toward the ceiling the whole time."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Arnold Shoulder Press",
+                  "cues": [
+                    "Start dumbbells in front of chin, palms facing you.",
+                    "Rotate palms outward as you press smoothly overhead.",
+                    "Keep your ribs locked down—do not arch your lower back."
+                  ]
+                }
+              },
+              "regression": "Do 1 arm at a time or pause 2 seconds on the floor between reps."
+            }
+          ]
+        },
+        {
+          "id": "vt-1-2",
+          "title": "Lat Flare Activation",
+          "type": "lesson",
+          "icon": "🦅",
+          "xp": 35,
+          "estMin": 7,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "vt-1-2-s1",
+              "type": "workout_checkin",
+              "muscle": "Lats",
+              "mode": "reps",
+              "baseVal": 12,
+              "sets": 2,
+              "tempo": "1s hard squeeze",
+              "defaultVariant": {
+                "name": "Doorframe Single-Arm Lat Pull",
+                "cues": [
+                  "Grip a solid doorframe at chest height, lean back slightly.",
+                  "Pull your chest toward your hand by driving your elbow to your hip.",
+                  "Do both left & right sides (12 each)."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Single-Arm Dumbbell Row",
+                  "cues": [
+                    "Brace one hand on a chair/knee, flat back.",
+                    "Sweep the dumbbell back in an arc toward your hip pocket.",
+                    "Squeeze your lat hard at the top; complete both sides."
+                  ]
+                }
+              },
+              "regression": "Stand closer upright to the doorframe or reduce range slightly."
+            },
+            {
+              "id": "vt-1-2-s2",
+              "type": "workout_checkin",
+              "muscle": "Upper Lats",
+              "mode": "reps",
+              "baseVal": 12,
+              "sets": 2,
+              "tempo": "3s pull",
+              "defaultVariant": {
+                "name": "Floor Towel Lat Pulldown",
+                "cues": [
+                  "Lie face down holding a towel stretched tight overhead.",
+                  "Pull the towel outward while dragging elbows down to your ribs.",
+                  "Lift chest slightly and squeeze your armpits tight."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Dumbbell Pullover (Floor)",
+                  "cues": [
+                    "Lie on back holding one dumbbell with both hands over chest.",
+                    "Lower slowly behind head with slightly bent elbows until lats stretch.",
+                    "Pull back over chest using your lats, not your triceps."
+                  ]
+                }
+              },
+              "regression": "Keep elbows more bent to reduce leverage."
+            },
+            {
+              "id": "vt-1-2-s3",
+              "type": "workout_checkin",
+              "muscle": "Tight Waist",
+              "mode": "time",
+              "baseVal": 25,
+              "sets": 2,
+              "tempo": "Zero arch",
+              "defaultVariant": {
+                "name": "Hollow Body Waist Lock",
+                "cues": [
+                  "Lie on back and glue your lower back flat to the floor.",
+                  "Lift shoulder blades & legs slightly, pull belly button inward.",
+                  "Breathe short breaths while keeping your waist rock solid."
+                ]
+              },
+              "regression": "Tuck one or both knees in toward your chest to protect your lower back."
+            }
+          ]
+        },
+        {
+          "id": "vt-1-3",
+          "title": "Pike & Delts Form Check",
+          "type": "form",
+          "icon": "📐",
+          "xp": 35,
+          "estMin": 7,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "vt-1-3-s0",
+              "type": "multiple_choice",
+              "prompt": "Quick Form Check: When rowing for lat flare, where should you aim your elbow?",
+              "options": [
+                { "id": "a", "label": "Straight up toward your ear", "sublabel": "High flare" },
+                { "id": "b", "label": "Sweeping back toward your hip pocket", "sublabel": "Lat arc" },
+                { "id": "c", "label": "Locked stiff without bending", "sublabel": "Straight arm" }
+              ],
+              "correctOptionId": "b",
+              "explanation": "Driving your elbow in an arc toward your hip pocket puts maximum tension directly on the lats instead of your upper traps."
+            },
+            {
+              "id": "vt-1-3-s1",
+              "type": "workout_checkin",
+              "muscle": "Front & Side Delts",
+              "mode": "reps",
+              "baseVal": 10,
+              "sets": 2,
+              "tempo": "2s down",
+              "defaultVariant": {
+                "name": "Pike Push-Up",
+                "cues": [
+                  "Form an inverted V with hands shoulder-width apart.",
+                  "Lower the top of your head forward past your fingertips (triangle shape).",
+                  "Push back hard through your shoulders."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Overhead Shoulder Press",
+                  "cues": [
+                    "Brace core tight and press dumbbells slightly forward of ears.",
+                    "Lock out smoothly without shrugging your neck.",
+                    "Control the lowering phase for 2 full seconds."
+                  ]
+                }
+              },
+              "regression": "Bend knees slightly or place hands on a sturdy elevated surface."
+            },
+            {
+              "id": "vt-1-3-s2",
+              "type": "workout_checkin",
+              "muscle": "Side Delts",
+              "mode": "time",
+              "baseVal": 25,
+              "sets": 2,
+              "tempo": "80% max push",
+              "defaultVariant": {
+                "name": "Isometric Side-Delt Door Press",
+                "cues": [
+                  "Stand inside a doorway, press backs of wrists outward into the frame.",
+                  "Keep elbows soft and traps relaxed down.",
+                  "Push outward smoothly—your side delts will ignite!"
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Leaning Side Lateral Raise",
+                  "cues": [
+                    "Hold a doorframe with one hand, lean sideways away.",
+                    "Raise dumbbell with free arm to parallel for huge side-delt stretch.",
+                    "Do 25s work per side with smooth controlled reps."
+                  ]
+                }
+              },
+              "regression": "Dial pushing intensity down to 60% effort and focus on zero neck tension."
+            },
+            {
+              "id": "vt-1-3-s3",
+              "type": "workout_checkin",
+              "muscle": "Upper Chest & Width",
+              "mode": "reps",
+              "baseVal": 12,
+              "sets": 2,
+              "tempo": "3s down",
+              "defaultVariant": {
+                "name": "Wide-Grip Push-Up (Slow)",
+                "cues": [
+                  "Place hands slightly wider than shoulders, elbows angled 45 degrees.",
+                  "Take 3 full seconds to lower chest near the floor.",
+                  "Drive up smoothly while keeping glutes & core tight."
+                ]
+              },
+              "regression": "Drop to knees or place hands on a bench/couch."
+            }
+          ]
+        },
+        {
+          "id": "vt-1-4",
+          "title": "Lateral Burnout Ladder",
+          "type": "challenge",
+          "icon": "🔥",
+          "xp": 40,
+          "estMin": 8,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "vt-1-4-s1",
+              "type": "workout_checkin",
+              "muscle": "Side Delts",
+              "mode": "reps",
+              "baseVal": 12,
+              "sets": 2,
+              "tempo": "Constant tension",
+              "defaultVariant": {
+                "name": "Towel Pull-Apart Raises",
+                "cues": [
+                  "Grip a towel at hip width and pull it apart hard the entire time.",
+                  "Raise arms up to shoulder level while pulling outward.",
+                  "Lower halfway, raise back up, then lower all the way."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "1.5-Rep Lateral Raises",
+                  "cues": [
+                    "Raise to shoulder height, lower halfway, lift back up, then lower fully.",
+                    "Keep tension on the side delts—never rest weights on your thighs.",
+                    "Embrace the burn while keeping posture tall."
+                  ]
+                }
+              },
+              "regression": "Switch to standard full-range reps and take a 5-second breather mid-set."
+            },
+            {
+              "id": "vt-1-4-s2",
+              "type": "workout_checkin",
+              "muscle": "Mid-Back & Lats",
+              "mode": "reps",
+              "baseVal": 14,
+              "sets": 2,
+              "tempo": "2s top hold",
+              "defaultVariant": {
+                "name": "Superman Lat Squeeze",
+                "cues": [
+                  "Lie prone, lift chest and arms overhead.",
+                  "Pull elbows hard into your ribcage like a lat pulldown.",
+                  "Hold that squeeze for 2 full seconds every rep."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Chest-Supported / Bent Row",
+                  "cues": [
+                    "Hinge forward, pull both dumbbells toward your hips.",
+                    "Pause 2 full seconds at the top squeezing shoulder blades down.",
+                    "Lower slowly without rounding your spine."
+                  ]
+                }
+              },
+              "regression": "Keep feet planted firmly on the floor during Superman reps."
+            },
+            {
+              "id": "vt-1-4-s3",
+              "type": "workout_checkin",
+              "muscle": "Waist Taper",
+              "mode": "time",
+              "baseVal": 20,
+              "sets": 2,
+              "tempo": "Exhale & draw in",
+              "defaultVariant": {
+                "name": "Stomach Vacuum Hold",
+                "cues": [
+                  "Exhale all air out gently while standing tall or on all fours.",
+                  "Draw your navel inward toward your spine without rounding back.",
+                  "Hold tight for the timer, taking tiny shallow sips of air if needed."
+                ]
+              },
+              "regression": "Do 10-second pulses with a relaxed breath in between."
+            }
+          ]
+        },
+        {
+          "id": "vt-1-5",
+          "title": "Unit 1 Boss: Broad Frame",
+          "type": "boss",
+          "icon": "👑",
+          "xp": 60,
+          "estMin": 9,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "vt-1-5-s1",
+              "type": "workout_checkin",
+              "muscle": "Shoulders",
+              "mode": "reps",
+              "baseVal": 12,
+              "sets": 2,
+              "tempo": "2s down",
+              "defaultVariant": {
+                "name": "Tempo Pike Push-Ups",
+                "cues": [
+                  "Hips high, lower crown of head smoothly forward.",
+                  "Press up explosively to full shoulder lockout.",
+                  "Keep core braced so hips stay stacked high."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Dumbbell Push Press",
+                  "cues": [
+                    "Tiny dip at knees, drive dumbbells overhead powerfully.",
+                    "Control the descent slowly for 2 seconds back to shoulders.",
+                    "Keep abs braced so lower back stays neutral."
+                  ]
+                }
+              },
+              "regression": "Incline hands on a bench or drop 3 reps with cleaner form."
+            },
+            {
+              "id": "vt-1-5-s2",
+              "type": "workout_checkin",
+              "muscle": "Lats & Upper Back",
+              "mode": "reps",
+              "baseVal": 12,
+              "sets": 2,
+              "tempo": "1s pause",
+              "defaultVariant": {
+                "name": "Bed-Sheet / Table Inverted Row",
+                "cues": [
+                  "Under a sturdy table (or grip doorway), pull chest toward edge.",
+                  "Keep body straight like a plank, elbows angled 45 degrees.",
+                  "Squeeze your lats together at the top."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Gorilla / Alternating Row",
+                  "cues": [
+                    "Hinge over with flat back, row one arm while other stays anchored.",
+                    "Pull toward hip pocket and keep torso still (no twisting).",
+                    "Complete reps cleanly on each side."
+                  ]
+                }
+              },
+              "regression": "Bend knees with feet flat on floor to lighten your bodyweight."
+            },
+            {
+              "id": "vt-1-5-s3",
+              "type": "workout_checkin",
+              "muscle": "Obliques & Waist",
+              "mode": "reps",
+              "baseVal": 10,
+              "sets": 2,
+              "tempo": "Controlled",
+              "defaultVariant": {
+                "name": "Side Plank Reach-Through",
+                "cues": [
+                  "Hold a crisp side plank on your forearm, hips stacked high.",
+                  "Thread your top arm under your ribs, then open tall to ceiling.",
+                  "Do both sides—builds that crisp V-taper waist line."
+                ]
+              },
+              "regression": "Drop your bottom knee to the floor for rock-solid support."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vt-u2",
+      "title": "Unit 2: Wing Expansion",
+      "desc": "Thicken your lats & rear delts for that 3D athletic silhouette.",
+      "nodes": [
+        {
+          "id": "vt-2-1",
+          "title": "Rear Delt 3D Pop",
+          "type": "lesson",
+          "icon": "🎯",
+          "xp": 40,
+          "estMin": 7,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "vt-2-1-s1",
+              "type": "workout_checkin",
+              "muscle": "Rear Delts",
+              "mode": "reps",
+              "baseVal": 14,
+              "sets": 2,
+              "tempo": "Slow sweep",
+              "defaultVariant": {
+                "name": "Reverse Snow Angels",
+                "cues": [
+                  "Lie face down, arms by hips, palms down.",
+                  "Lift arms off floor and sweep wide overhead without touching ground.",
+                  "Reverse back to hips keeping shoulder blades pulled down."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Incline/Bent Rear Delt Swings",
+                  "cues": [
+                    "Hinge forward 45 degrees, palms facing back.",
+                    "Drive dumbbells back and slightly out in a 45-degree arc.",
+                    "Feel the back of your shoulders light up!"
+                  ]
+                }
+              },
+              "regression": "Keep thumbs slightly up and pause briefly at hips each rep."
+            },
+            {
+              "id": "vt-2-1-s2",
+              "type": "workout_checkin",
+              "muscle": "Delts & Upper Chest",
+              "mode": "reps",
+              "baseVal": 10,
+              "sets": 2,
+              "tempo": "Controlled",
+              "defaultVariant": {
+                "name": "Pseudo-Planche Push-Up",
+                "cues": [
+                  "Turn fingers slightly outward, lean shoulders forward past wrists.",
+                  "Lower slowly while elbows stay tight to ribs.",
+                  "Press smoothly back up."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Wide Upright Row (Safe)",
+                  "cues": [
+                    "Grip dumbbells slightly wider than shoulders.",
+                    "Lead with elbows up to nipple/chest height—never jam shoulders up.",
+                    "Pause 1 second at top, lower slowly."
+                  ]
+                }
+              },
+              "regression": "Lean less far forward or do standard slow push-ups."
+            },
+            {
+              "id": "vt-2-1-s3",
+              "type": "workout_checkin",
+              "muscle": "Shoulder Density",
+              "mode": "time",
+              "baseVal": 30,
+              "sets": 2,
+              "tempo": "Locked tall",
+              "defaultVariant": {
+                "name": "Wall Handstand / High Pike Hold",
+                "cues": [
+                  "Walk feet slightly up a wall or chair into a steep pike.",
+                  "Push the floor away strongly through your shoulders.",
+                  "Breathe steady and keep ribs tucked in."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Overhead Isometric Hold",
+                  "cues": [
+                    "Hold dumbbells locked overhead with active shoulders.",
+                    "Brace abs hard so ribs do not flare.",
+                    "Hold tall for the full countdown."
+                  ]
+                }
+              },
+              "regression": "Keep feet on the floor in a regular pike position."
+            }
+          ]
+        },
+        {
+          "id": "vt-2-2",
+          "title": "Lat Width Stretch",
+          "type": "lesson",
+          "icon": "🌊",
+          "xp": 40,
+          "estMin": 7,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "vt-2-2-s1",
+              "type": "workout_checkin",
+              "muscle": "Lower & Outer Lats",
+              "mode": "reps",
+              "baseVal": 12,
+              "sets": 2,
+              "tempo": "Deep stretch",
+              "defaultVariant": {
+                "name": "Doorway Lat Hang & Pull",
+                "cues": [
+                  "Grip doorframe overhead with one hand, drop hips back to stretch lat.",
+                  "Pull elbow down to hip pocket without bending wrist.",
+                  "Feel a deep stretch along your side ribcage. Both sides!"
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Single-Arm Lat Pulldown Sim",
+                  "cues": [
+                    "Lean torso slightly forward, sweep dumbbell in a long arc from front knee to hip.",
+                    "Focus on stretching the lat at the bottom before pulling back.",
+                    "Complete cleanly on both sides."
+                  ]
+                }
+              },
+              "regression": "Shorten the lean angle so less bodyweight hangs on your arm."
+            },
+            {
+              "id": "vt-2-2-s2",
+              "type": "workout_checkin",
+              "muscle": "Upper Back & Lats",
+              "mode": "reps",
+              "baseVal": 14,
+              "sets": 2,
+              "tempo": "2s squeeze",
+              "defaultVariant": {
+                "name": "Towel High-Pull Rows",
+                "cues": [
+                  "Anchor a towel under one foot while hinged forward.",
+                  "Pull hands apart and upward toward lower ribs with max tension.",
+                  "Hold each squeeze for 2 seconds."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Wide Dumbbell Row",
+                  "cues": [
+                    "Hinge at hips, angle elbows slightly wider (~60 degrees).",
+                    "Row up squeezing upper lats and rhomboids hard.",
+                    "Lower slowly to a full stretch."
+                  ]
+                }
+              },
+              "regression": "Stand slightly more upright to ease lower back fatigue."
+            },
+            {
+              "id": "vt-2-2-s3",
+              "type": "workout_checkin",
+              "muscle": "Core & Waist",
+              "mode": "reps",
+              "baseVal": 12,
+              "sets": 2,
+              "tempo": "Slow exhale",
+              "defaultVariant": {
+                "name": "Dead Bug Anti-Arch",
+                "cues": [
+                  "Lie on back, arms up, knees at 90 degrees.",
+                  "Extend opposite arm & leg slowly while pressing lower back into floor.",
+                  "Exhale fully as you extend to cinch your waist."
+                ]
+              },
+              "regression": "Tap heel closer to your glutes instead of straightening leg fully."
+            }
+          ]
+        },
+        {
+          "id": "vt-2-3",
+          "title": "V-Frame Superset",
+          "type": "challenge",
+          "icon": "⚡",
+          "xp": 45,
+          "estMin": 8,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "vt-2-3-s1",
+              "type": "workout_checkin",
+              "muscle": "Delts",
+              "mode": "reps",
+              "baseVal": 10,
+              "sets": 2,
+              "tempo": "2s down",
+              "defaultVariant": {
+                "name": "Elevated Pike Push-Ups",
+                "cues": [
+                  "Place toes on a low step or sturdy chair, hips stacked above hands.",
+                  "Lower head forward smoothly with elbows tucked 45 degrees.",
+                  "Drive straight back up."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Seated Shoulder Press",
+                  "cues": [
+                    "Perform crisp seated overhead presses with upright chest.",
+                    "No momentum or leg drive—pure shoulder power.",
+                    "Pause 1 second at bottom before pressing up."
+                  ]
+                }
+              },
+              "regression": "Keep feet on the floor for regular pike push-ups."
+            },
+            {
+              "id": "vt-2-3-s2",
+              "type": "workout_checkin",
+              "muscle": "Side Delts",
+              "mode": "time",
+              "baseVal": 35,
+              "sets": 2,
+              "tempo": "Non-stop burn",
+              "defaultVariant": {
+                "name": "Doorframe Iso Side-Delt Burn",
+                "cues": [
+                  "Press backs of hands hard outward into a doorway.",
+                  "Keep shoulders down away from ears.",
+                  "Hold steady tension until the timer hits zero!"
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Drop-Set Lateral Raises",
+                  "cues": [
+                    "Perform controlled lateral raises for the entire timer.",
+                    "If arms fail, bend elbows to 90 degrees and keep pumping.",
+                    "Zero trap shrugging!"
+                  ]
+                }
+              },
+              "regression": "Break into two 15-second bursts with 5 seconds shake-out."
+            },
+            {
+              "id": "vt-2-3-s3",
+              "type": "workout_checkin",
+              "muscle": "Waist & Stability",
+              "mode": "reps",
+              "baseVal": 16,
+              "sets": 2,
+              "tempo": "Frozen hips",
+              "defaultVariant": {
+                "name": "Plank Shoulder Taps (Zero Sway)",
+                "cues": [
+                  "High plank with feet slightly wider than hips.",
+                  "Tap opposite shoulder slowly without letting hips twist.",
+                  "Keep belly tight and shoulders strong."
+                ]
+              },
+              "regression": "Drop knees to floor while maintaining a straight torso line."
+            }
+          ]
+        },
+        {
+          "id": "vt-2-4",
+          "title": "Posture & Mobility Reset",
+          "type": "form",
+          "icon": "🧘",
+          "xp": 30,
+          "estMin": 6,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "vt-2-4-s1",
+              "type": "workout_checkin",
+              "muscle": "Upper Back Mobility",
+              "mode": "reps",
+              "baseVal": 10,
+              "sets": 2,
+              "tempo": "Deep breath",
+              "defaultVariant": {
+                "name": "Thoracic Open-Books",
+                "cues": [
+                  "Lie on side with knees stacked at 90 degrees.",
+                  "Open top arm across body to floor behind you while watching hand.",
+                  "Exhale deeply at the open stretch; do both sides."
+                ]
+              },
+              "regression": "Keep arm slightly bent if shoulder feels tight."
+            },
+            {
+              "id": "vt-2-4-s2",
+              "type": "workout_checkin",
+              "muscle": "Serratus & Frame",
+              "mode": "reps",
+              "baseVal": 14,
+              "sets": 2,
+              "tempo": "Locked elbows",
+              "defaultVariant": {
+                "name": "Scapular Push-Ups",
+                "cues": [
+                  "Hold a high plank with straight elbows the whole time.",
+                  "Pinch shoulder blades together, then push floor away to dome upper back.",
+                  "Builds serratus muscles along your ribs!"
+                ]
+              },
+              "regression": "Perform on knees or against a wall."
+            },
+            {
+              "id": "vt-2-4-s3",
+              "type": "workout_checkin",
+              "muscle": "Lat Recovery",
+              "mode": "time",
+              "baseVal": 30,
+              "sets": 2,
+              "tempo": "Slow exhale",
+              "defaultVariant": {
+                "name": "Child's Pose Lat Stretch",
+                "cues": [
+                  "Kneel and walk hands far forward, then slightly to one side.",
+                  "Sink armpits gently toward floor for a deep outer-lat stretch.",
+                  "Switch sides halfway through."
+                ]
+              },
+              "regression": "Rest hips slightly higher if knees feel tight."
+            }
+          ]
+        },
+        {
+          "id": "vt-2-5",
+          "title": "Unit 2 Boss: Dorito Back",
+          "type": "boss",
+          "icon": "🏆",
+          "xp": 75,
+          "estMin": 10,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "vt-2-5-s1",
+              "type": "workout_checkin",
+              "muscle": "Full Shoulders",
+              "mode": "reps",
+              "baseVal": 10,
+              "sets": 2,
+              "tempo": "Fluid control",
+              "defaultVariant": {
+                "name": "Dive-Bomber Push-Ups",
+                "cues": [
+                  "Start in high pike, swoop chest low through hands into upward arch.",
+                  "Reverse smoothly back into high pike.",
+                  "Builds shoulder strength through every angle."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Arnold Press + Lateral Combo",
+                  "cues": [
+                    "1 Arnold press + 1 lateral raise = 1 complete rep.",
+                    "Keep tempo crisp and abs locked down.",
+                    "Feel every head of your delts pumping."
+                  ]
+                }
+              },
+              "regression": "Skip the reverse swoop—just press hips straight back up to pike."
+            },
+            {
+              "id": "vt-2-5-s2",
+              "type": "workout_checkin",
+              "muscle": "Thick Lats",
+              "mode": "reps",
+              "baseVal": 12,
+              "sets": 2,
+              "tempo": "2s top squeeze",
+              "defaultVariant": {
+                "name": "Archer / One-Arm Towel Row",
+                "cues": [
+                  "Grip doorway/towel, pull torso powerfully while sweeping elbow to hip.",
+                  "Hold the peak lat squeeze for 2 full seconds.",
+                  "Complete reps cleanly on each side."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Heavy Pause Dumbbell Row",
+                  "cues": [
+                    "Row dumbbell smoothly to hip pocket, freeze for 2 seconds.",
+                    "Lower for 3 seconds to maximize muscle growth stimulus.",
+                    "Complete both sides."
+                  ]
+                }
+              },
+              "regression": "Use both hands for assistance on the last few reps."
+            },
+            {
+              "id": "vt-2-5-s3",
+              "type": "workout_checkin",
+              "muscle": "360° Tight Waist",
+              "mode": "time",
+              "baseVal": 35,
+              "sets": 2,
+              "tempo": "Zero drop",
+              "defaultVariant": {
+                "name": "Hollow-to-Side-Plank Roll",
+                "cues": [
+                  "Hold hollow body for 5s, roll smoothly into right side plank 5s.",
+                  "Roll back to hollow, then left side plank—never drop legs!",
+                  "Ultimate waist-tightening finisher."
+                ]
+              },
+              "regression": "Tuck knees slightly while rolling between positions."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

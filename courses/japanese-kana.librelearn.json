@@ -1,0 +1,392 @@
+{
+  "schemaVersion": "1.0",
+  "id": "japanese-kana",
+  "title": "Japanese Kana & Phrases",
+  "shortTitle": "Japanese",
+  "tagline": "Master Hiragana vowels, K-row syllables & polite everyday phrases.",
+  "description": "Decode Japanese Hiragana visually with audio pronunciation, hover-to-translate word hints, pair matching, kana word building, listening drills, and a Tokyo konbini checkout mini-story.",
+  "topic": "languages",
+  "icon": "🇯🇵",
+  "mascot": "pip",
+  "theme": "rose",
+  "level": "Beginner",
+  "estMinPerNode": 6,
+  "niche": false,
+  "tags": ["Languages", "Hiragana", "Audio TTS"],
+  "author": "LibreLearn Core",
+  "version": "1.1.0",
+  "mechanics": {},
+  "guide": [
+    {
+      "title": "5 Crisp Vowels First",
+      "body": "Japanese has only 5 pure vowel sounds: a (ah), i (ee), u (oo), e (eh), o (oh). Once you lock these in, reading Hiragana becomes super predictable."
+    },
+    {
+      "title": "Polite Ending -masu & Desu",
+      "body": "Words ending in 'desu' (pronounced 'dess') and 'arigatou gozaimasu' keep conversations respectful and natural in Japan."
+    }
+  ],
+  "units": [
+    {
+      "id": "jp-u1",
+      "title": "Unit 1: Hiragana Vowels & K-Row",
+      "desc": "Read and hear あ い う え お plus か き く け こ.",
+      "nodes": [
+        {
+          "id": "jp-1-1",
+          "title": "The 5 Vowels (あいうえお)",
+          "type": "lesson",
+          "icon": "あ",
+          "xp": 30,
+          "estMin": 5,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "jp-1-1-s1",
+              "type": "flashcard_concept",
+              "badge": "Hiragana Vowels",
+              "title": "あ・い・う・え・お (a, i, u, e, o)",
+              "body": "Every syllable in Japanese is built on these 5 pure vowel sounds. Tap the speaker to hear them spoken cleanly.",
+              "highlight": "あ (a) • い (i) • う (u) • え (e) • お (o)",
+              "audio": { "text": "あ、い、う、え、お", "lang": "ja-JP" },
+              "glossary": {
+                "あ": "a (like 'ah' in father)",
+                "い": "i (like 'ee' in see)",
+                "う": "u (like 'oo' in soon)",
+                "え": "e (like 'eh' in bed)",
+                "お": "o (like 'oh' in more)"
+              },
+              "bullets": [
+                "あ (a) — like 'ah' in father",
+                "い (i) — like 'ee' in see",
+                "う (u) — like 'oo' in soon",
+                "え (e) — like 'eh' in bed",
+                "お (o) — like 'oh' in more"
+              ]
+            },
+            {
+              "id": "jp-1-1-s2",
+              "type": "match_pairs",
+              "prompt": "Match each Hiragana vowel to its reading",
+              "pairs": [
+                { "id": "v1", "left": "あ", "right": "a" },
+                { "id": "v2", "left": "い", "right": "i" },
+                { "id": "v3", "left": "う", "right": "u" },
+                { "id": "v4", "left": "え", "right": "e" },
+                { "id": "v5", "left": "お", "right": "o" }
+              ],
+              "explanation": "You matched all 5 foundational Japanese vowel sounds!"
+            },
+            {
+              "id": "jp-1-1-s3",
+              "type": "multiple_choice",
+              "prompt": "Which Hiragana character makes the 'i' (ee) sound?",
+              "audio": { "text": "い", "lang": "ja-JP" },
+              "options": [
+                { "id": "a", "label": "あ", "sublabel": "a" },
+                { "id": "b", "label": "い", "sublabel": "i" },
+                { "id": "c", "label": "お", "sublabel": "o" }
+              ],
+              "correctOptionId": "b",
+              "explanation": "い looks like two side-by-side vertical strokes (like two 'i's!) and sounds like 'ee'."
+            },
+            {
+              "id": "jp-1-1-s4",
+              "type": "type_answer",
+              "prompt": "Type the romaji reading of 'あい' (love)",
+              "sourceText": "あい",
+              "audio": { "text": "あい", "lang": "ja-JP" },
+              "acceptedAnswers": ["ai"],
+              "explanation": "あ (a) + い (i) = ai, the Japanese word for love!"
+            }
+          ]
+        },
+        {
+          "id": "jp-1-2",
+          "title": "K-Row Syllables (かきくけこ)",
+          "type": "lesson",
+          "icon": "か",
+          "xp": 35,
+          "estMin": 6,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "jp-1-2-s1",
+              "type": "flashcard_concept",
+              "badge": "K-Row",
+              "title": "Add 'k' to the 5 Vowels",
+              "body": "Combine 'k' with the 5 vowels to unlock real words like kaki (persimmon) and ike (pond).",
+              "highlight": "か (ka) • き (ki) • く (ku) • け (ke) • こ (ko)",
+              "audio": { "text": "か、き、く、け、こ", "lang": "ja-JP" },
+              "glossary": {
+                "か": "ka (karate kick)",
+                "き": "ki (shaped like a key)",
+                "く": "ku (bird beak)",
+                "こ": "ko (two coins)"
+              },
+              "bullets": [
+                "か (ka) — looks like a karate kick",
+                "き (ki) — looks like an old-fashioned key",
+                "く (ku) — like a bird's beak saying 'ku'",
+                "こ (ko) — two coins stacked"
+              ]
+            },
+            {
+              "id": "jp-1-2-s2",
+              "type": "match_pairs",
+              "prompt": "Match each K-row kana to its sound",
+              "pairs": [
+                { "id": "k1", "left": "か", "right": "ka" },
+                { "id": "k2", "left": "き", "right": "ki" },
+                { "id": "k3", "left": "く", "right": "ku" },
+                { "id": "k4", "left": "こ", "right": "ko" }
+              ],
+              "explanation": "Nice! K-row combines k + a/i/u/e/o consistently."
+            },
+            {
+              "id": "jp-1-2-s3",
+              "type": "listening",
+              "prompt": "Listen and pick the matching kana word",
+              "audio": { "text": "きく", "lang": "ja-JP" },
+              "mode": "choice",
+              "options": [
+                { "id": "a", "label": "かき (kaki)" },
+                { "id": "b", "label": "きく (kiku — to listen)" },
+                { "id": "c", "label": "こい (koi — carp)" }
+              ],
+              "correctOptionId": "b",
+              "transcript": "きく (kiku)",
+              "explanation": "'きく' (kiku) means 'to listen' or 'chrysanthemum'."
+            }
+          ]
+        },
+        {
+          "id": "jp-1-3",
+          "title": "Unit 1 Boss: Kana Word Builder",
+          "type": "boss",
+          "icon": "👑",
+          "xp": 50,
+          "estMin": 6,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "jp-1-3-s1",
+              "type": "word_bank",
+              "prompt": "Build the Japanese word for 'voice' (ko-e)",
+              "sourceText": "koe (voice)",
+              "audio": { "text": "こえ", "lang": "ja-JP" },
+              "correctTokens": ["こ", "え"],
+              "acceptedAnswers": ["こ え"],
+              "distractors": ["あ", "き", "く"],
+              "explanation": "こ (ko) + え (e) = こえ (koe, voice)!"
+            },
+            {
+              "id": "jp-1-3-s2",
+              "type": "type_answer",
+              "prompt": "Read 'あか' (red) and type its romaji",
+              "sourceText": "あか",
+              "audio": { "text": "あか", "lang": "ja-JP" },
+              "acceptedAnswers": ["aka"],
+              "explanation": "あ (a) + か (ka) = aka (the Japanese word for red)!"
+            },
+            {
+              "id": "jp-1-3-s3",
+              "type": "multiple_choice",
+              "prompt": "What does 'いけ' (ike) mean?",
+              "options": [
+                { "id": "a", "label": "Pond", "icon": "🪷" },
+                { "id": "b", "label": "Mountain", "icon": "🗻" },
+                { "id": "c", "label": "Train", "icon": "🚄" }
+              ],
+              "correctOptionId": "a",
+              "explanation": "いけ (ike) means pond — you can read real Japanese words now!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jp-u2",
+      "title": "Unit 2: Everyday Tokyo Phrases",
+      "desc": "Greet people politely, say thank you, and check out at a convenience store.",
+      "nodes": [
+        {
+          "id": "jp-2-1",
+          "title": "Polite Greetings",
+          "type": "lesson",
+          "icon": "🙇",
+          "xp": 35,
+          "estMin": 6,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "jp-2-1-s1",
+              "type": "flashcard_concept",
+              "badge": "Core Phrases",
+              "title": "Konnichiwa & Arigatou",
+              "body": "Master these three polite phrases and you can greet anyone warmly from morning to night.",
+              "highlight": "こんにちは • ありがとうございます",
+              "audio": { "text": "こんにちは。ありがとうございます。", "lang": "ja-JP" },
+              "glossary": {
+                "おはようございます": "Good morning (polite)",
+                "こんにちは": "Hello / Good afternoon",
+                "ありがとうございます": "Thank you very much"
+              },
+              "bullets": [
+                "おはようございます (Ohayou gozaimasu) = Good morning",
+                "こんにちは (Konnichiwa) = Hello / Good afternoon",
+                "ありがとうございます (Arigatou gozaimasu) = Thank you very much"
+              ]
+            },
+            {
+              "id": "jp-2-1-s2",
+              "type": "match_pairs",
+              "prompt": "Match the polite phrases",
+              "pairs": [
+                { "id": "p1", "left": "こんにちは", "right": "Hello" },
+                { "id": "p2", "left": "すみません", "right": "Excuse me" },
+                { "id": "p3", "left": "ありがとうございます", "right": "Thank you" },
+                { "id": "p4", "left": "はい", "right": "Yes" }
+              ],
+              "explanation": "Great! Sumimasen and Arigatou gozaimasu are the two most useful phrases in Tokyo."
+            },
+            {
+              "id": "jp-2-1-s3",
+              "type": "multiple_choice",
+              "prompt": "How do you politely get a waiter's attention?",
+              "audio": { "text": "すみません", "lang": "ja-JP" },
+              "options": [
+                { "id": "a", "label": "すみません (Sumimasen)" },
+                { "id": "b", "label": "さようなら (Sayounara)" },
+                { "id": "c", "label": "いいえ (Iie)" }
+              ],
+              "correctOptionId": "a",
+              "explanation": "'Sumimasen' works for 'Excuse me', 'I'm sorry', and even 'Thank you' in daily conversation!"
+            }
+          ]
+        },
+        {
+          "id": "jp-2-2",
+          "title": "Ordering Coffee & Matcha",
+          "type": "lesson",
+          "icon": "🍵",
+          "xp": 35,
+          "estMin": 6,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "jp-2-2-s0",
+              "type": "flashcard_concept",
+              "badge": "Ordering Pattern",
+              "title": "[Item] + を + お願いします",
+              "body": "Put whatever you want before を お願いします (o onegaishimasu) to order politely at any café or counter.",
+              "highlight": "コーヒーをお願いします (Coffee, please)",
+              "audio": { "text": "コーヒーをお願いします", "lang": "ja-JP" },
+              "glossary": {
+                "コーヒー": "coffee (koohii)",
+                "お水": "water (omizu)",
+                "お願いします": "please (onegaishimasu)"
+              },
+              "bullets": [
+                "コーヒー (koohii) = coffee",
+                "お水 (omizu) = water",
+                "お願いします = please"
+              ]
+            },
+            {
+              "id": "jp-2-2-s1",
+              "type": "word_bank",
+              "prompt": "Build: 'Coffee, please.'",
+              "sourceText": "Coffee, please.",
+              "audio": { "text": "コーヒーをお願いします", "lang": "ja-JP" },
+              "correctTokens": ["コーヒー", "を", "お願いします"],
+              "distractors": ["みず", "はい", "すみません"],
+              "explanation": "'...o onegaishimasu' (をお願いします) is the go-to polite way to order anything!"
+            },
+            {
+              "id": "jp-2-2-s2",
+              "type": "fill_blank",
+              "prompt": "Fill in the polite ordering particle",
+              "template": "お水 ___ お願いします。(Water, please.)",
+              "choices": ["を", "は", "no"],
+              "acceptedAnswers": ["を"],
+              "explanation": "The particle を (o) marks the object you are requesting."
+            },
+            {
+              "id": "jp-2-2-s3",
+              "type": "listening",
+              "prompt": "Listen: What did the customer ask for?",
+              "audio": { "text": "お水をお願いします", "lang": "ja-JP" },
+              "mode": "choice",
+              "options": [
+                { "id": "a", "label": "Green tea" },
+                { "id": "b", "label": "Water (Omizu)" },
+                { "id": "c", "label": "Coffee" }
+              ],
+              "correctOptionId": "b",
+              "transcript": "お水をお願いします (Omizu o onegaishimasu)",
+              "explanation": "お水 (omizu) means cold drinking water!"
+            }
+          ]
+        },
+        {
+          "id": "jp-2-3",
+          "title": "Story: Tokyo Konbini Checkout",
+          "type": "boss",
+          "icon": "🏪",
+          "xp": 60,
+          "estMin": 7,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "jp-2-3-s1",
+              "type": "dialogue",
+              "title": "Late-Night Onigiri Run",
+              "setting": "Shibuya Konbini",
+              "glossary": {
+                "いらっしゃいませ": "Welcome to the store!",
+                "袋": "shopping bag (fukuro)",
+                "大丈夫です": "I'm okay / no need (daijoubu desu)"
+              },
+              "messages": [
+                { "speaker": "Clerk", "side": "left", "text": "いらっしゃいませ！袋はいりますか？", "translation": "Welcome! Would you like a bag?", "audio": { "text": "いらっしゃいませ。袋はいりますか？", "lang": "ja-JP" } },
+                { "speaker": "Kenji", "side": "right", "text": "いいえ、大丈夫です。", "translation": "No, I'm good (no bag needed).", "audio": { "text": "いいえ、大丈夫です。", "lang": "ja-JP" } },
+                { "speaker": "Clerk", "side": "left", "text": "ありがとうございます！", "translation": "Thank you very much!", "audio": { "text": "ありがとうございます！", "lang": "ja-JP" } }
+              ],
+              "question": {
+                "prompt": "Did Kenji want a shopping bag?",
+                "options": [
+                  { "id": "a", "label": "Yes, two bags" },
+                  { "id": "b", "label": "No, he said 'Iie, daijoubu desu'" },
+                  { "id": "c", "label": "He asked for water" }
+                ],
+                "correctOptionId": "b",
+                "explanation": "'いいえ、大丈夫です' (Iie, daijoubu desu) is the most useful phrase in Japan for 'No, I'm okay!'"
+              }
+            },
+            {
+              "id": "jp-2-3-s2",
+              "type": "type_answer",
+              "prompt": "Type the romaji for '大丈夫' (I'm okay / all good)",
+              "acceptedAnswers": ["daijoubu", "daijobu"],
+              "explanation": "Daijoubu (大丈夫) means 'okay / all good' in everyday Japanese!"
+            },
+            {
+              "id": "jp-2-3-s3",
+              "type": "multiple_choice",
+              "prompt": "What does 'いらっしゃいませ' mean when you walk into a Japanese shop?",
+              "audio": { "text": "いらっしゃいませ", "lang": "ja-JP" },
+              "options": [
+                { "id": "a", "label": "Welcome! (Customer greeting)" },
+                { "id": "b", "label": "Goodbye!" },
+                { "id": "c", "label": "Check please!" }
+              ],
+              "correctOptionId": "a",
+              "explanation": "'Irasshaimase' is the friendly store welcome you hear everywhere in Japan."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

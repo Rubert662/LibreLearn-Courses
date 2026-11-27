@@ -1,0 +1,353 @@
+{
+  "schemaVersion": "1.0",
+  "id": "sourdough-espresso",
+  "title": "Artisan Sourdough & Espresso",
+  "shortTitle": "Bake & Brew",
+  "tagline": "Feed bubbly starters, nail stretch-and-folds & pull syrupy espresso shots.",
+  "description": "Hands-on kitchen & coffee lab nodes combining interactive checklists with timers, troubleshooting quizzes, ratio drills, and step ordering.",
+  "topic": "cooking",
+  "icon": "🥖",
+  "mascot": "sprout",
+  "theme": "orange",
+  "level": "Intermediate",
+  "estMinPerNode": 7,
+  "niche": true,
+  "tags": ["Specific Skill", "Kitchen Lab", "Timers"],
+  "author": "LibreLearn Core",
+  "version": "1.1.0",
+  "mechanics": {
+    "dailyGuardrail": {
+      "enabled": true,
+      "idealMax": 2,
+      "warnAt": 2,
+      "label": "Daily Kitchen Focus",
+      "reason": "Fermentation and espresso dialing reward calm tasting and patience—1–2 nodes/day keeps your palate fresh."
+    }
+  },
+  "guide": [
+    {
+      "title": "Weigh Everything in Grams",
+      "body": "Flour settles in measuring cups—a scoop can vary by 30%. A cheap digital gram scale makes every bake and shot repeatable."
+    },
+    {
+      "title": "Watch the Dough, Not the Clock",
+      "body": "Warm kitchens ferment fast; cold kitchens ferment slow. Look for puffy domes, jiggle, and a 50–75% rise."
+    },
+    {
+      "title": "Change One Espresso Variable at a Time",
+      "body": "Keep dose and temperature steady while you dial in grind size first."
+    }
+  ],
+  "units": [
+    {
+      "id": "se-u1",
+      "title": "Unit 1: Living Starter & Bulk Fermentation",
+      "desc": "Build fermentation strength and dough tension with zero guesswork.",
+      "nodes": [
+        {
+          "id": "se-1-1",
+          "title": "1:2:2 Starter Feeding Lab",
+          "type": "lesson",
+          "icon": "🫙",
+          "xp": 35,
+          "estMin": 6,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "se-1-1-s1",
+              "type": "flashcard_concept",
+              "badge": "Ratio Rule",
+              "title": "The 1 : 2 : 2 Feeding Ratio",
+              "body": "Discard down to 25g starter, then feed 50g water + 50g flour. That 1:2:2 ratio gives wild yeast enough fresh food to double or triple in 4–6 hours.",
+              "highlight": "25g Starter + 50g Water (78°F) + 50g Flour",
+              "glossary": {
+                "hooch": "Clear/amber alcohol liquid formed when starter is hungry",
+                "peak": "Domed puffy top with web-like bubbles before starter falls"
+              },
+              "bullets": [
+                "Use lukewarm water (~75–80°F / 24–27°C)",
+                "Mark jar height with a rubber band to track rise",
+                "Peak = domed top with web-like bubbles on the glass"
+              ],
+              "mascotSpeech": "Ready to wake up your starter? Let's run the feeding lab!"
+            },
+            {
+              "id": "se-1-1-s2",
+              "type": "checklist_lab",
+              "title": "Feed Your Starter Cleanly",
+              "intro": "Check off each step as you prep your jar. Use the built-in timer to let the flour hydrate cleanly.",
+              "durationSec": 60,
+              "items": [
+                { "id": "c1", "text": "Spoon 25g active starter into a clean jar", "detail": "Save discard in the fridge for pancakes!" },
+                { "id": "c2", "text": "Stir in 50g lukewarm water until milky", "detail": "Dissolving the starter first prevents dry flour lumps." },
+                { "id": "c3", "text": "Mix 50g bread or whole-wheat flour until no dry spots remain", "detail": "Scrape down jar walls cleanly." },
+                { "id": "c4", "text": "Place rubber band at the top line & cover loosely" }
+              ],
+              "tip": "If the top looks flat and craters slightly, your starter just passed peak—still great for dough, just slightly tangier."
+            },
+            {
+              "id": "se-1-1-s3",
+              "type": "multiple_choice",
+              "prompt": "When is your starter at its strongest baking peak?",
+              "options": [
+                { "id": "a", "label": "Right after mixing, flat & dense" },
+                { "id": "b", "label": "Doubled/tripled, domed top, airy honeycomb bubbles" },
+                { "id": "c", "label": "Collapsed with clear hooch liquid on top" }
+              ],
+              "correctOptionId": "b",
+              "explanation": "A domed, bubbly peak means yeast activity is surging—perfect for maximum oven spring."
+            }
+          ]
+        },
+        {
+          "id": "se-1-2",
+          "title": "Stretch & Fold Mechanics",
+          "type": "lesson",
+          "icon": "👐",
+          "xp": 40,
+          "estMin": 7,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "se-1-2-s0",
+              "type": "flashcard_concept",
+              "badge": "Gluten Physics",
+              "title": "Why Gentle Stretch & Folds Beat Kneading",
+              "body": "Time + hydration (autolyse) naturally link flour proteins into gluten. Four gentle stretch-and-folds spaced 30 minutes apart align those strands without tearing air pockets.",
+              "highlight": "Autolyse → Bulk Ferment + 4× Folds → Cold Proof",
+              "glossary": {
+                "autolyse": "Resting mixed flour & water before adding salt/starter",
+                "bulk ferment": "First main rise of the whole dough mass"
+              },
+              "bullets": [
+                "Wet fingertips lightly so dough slides cleanly",
+                "Stop pulling as soon as you feel tight resistance",
+                "75% hydration = 75g water per 100g flour"
+              ]
+            },
+            {
+              "id": "se-1-2-s1",
+              "type": "reorder",
+              "prompt": "Order the classic sourdough bake timeline",
+              "items": [
+                { "id": "b3", "label": "Shape tight boule & cold-proof overnight" },
+                { "id": "b1", "label": "Autolyse flour + water, then mix starter & salt" },
+                { "id": "b4", "label": "Score with razor & bake in preheated Dutch oven" },
+                { "id": "b2", "label": "Bulk ferment with 3–4 sets of stretch & folds" }
+              ],
+              "correctOrder": ["b1", "b2", "b3", "b4"],
+              "explanation": "Mix → Bulk ferment & fold → Cold proof → Score & Dutch-oven bake!"
+            },
+            {
+              "id": "se-1-2-s2",
+              "type": "checklist_lab",
+              "title": "1-Minute Stretch & Fold Round",
+              "intro": "Wet your fingertips slightly so dough never sticks, then complete one full bowl rotation:",
+              "durationSec": 45,
+              "items": [
+                { "id": "f1", "text": "Grab the 12 o'clock edge, stretch gently up until resistance, fold over center" },
+                { "id": "f2", "text": "Rotate bowl 90°, stretch & fold the next side over" },
+                { "id": "f3", "text": "Complete all 4 sides until dough feels noticeably tighter & smoother" }
+              ],
+              "tip": "Stop stretching if the dough feels like tearing—gentle tension builds silky gluten."
+            },
+            {
+              "id": "se-1-2-s3",
+              "type": "fill_blank",
+              "prompt": "For a 500g flour loaf at 75% hydration, how many grams of water do you add?",
+              "template": "500g flour × 0.75 = ___ grams of water",
+              "choices": ["325", "375", "400", "450"],
+              "acceptedAnswers": ["375"],
+              "explanation": "500 × 0.75 = 375g water (Baker's Percentages always measure relative to flour weight!)."
+            }
+          ]
+        },
+        {
+          "id": "se-1-3",
+          "title": "Unit 1 Boss: Dutch Oven Bake",
+          "type": "boss",
+          "icon": "👑",
+          "xp": 55,
+          "estMin": 8,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "se-1-3-s1",
+              "type": "multiple_choice",
+              "prompt": "Why do we bake sourdough covered inside a Dutch oven for the first 20 minutes?",
+              "options": [
+                { "id": "a", "label": "To keep the crust soft and pale" },
+                { "id": "b", "label": "To trap steam so the crust stays elastic while the loaf springs tall" },
+                { "id": "c", "label": "To stop the bottom from baking" }
+              ],
+              "correctOptionId": "b",
+              "explanation": "Trapped steam delays crust hardening, unlocking huge oven spring and a blistered ear!"
+            },
+            {
+              "id": "se-1-3-s2",
+              "type": "match_pairs",
+              "prompt": "Match each loaf symptom to its cause",
+              "pairs": [
+                { "id": "s1", "left": "Gummy, tight bottom + giant caves", "right": "Under-fermented" },
+                { "id": "s2", "left": "Flat pancake + sour smell", "right": "Over-fermented" },
+                { "id": "s3", "left": "Tall ear + open lacy crumb", "right": "Well-fermented & shaped" }
+              ],
+              "explanation": "Reading your crumb tells you exactly how to adjust bulk fermentation time next bake!"
+            },
+            {
+              "id": "se-1-3-s3",
+              "type": "type_answer",
+              "prompt": "At what angle (~degrees) should you hold the razor lame to score a crisp ear?",
+              "placeholder": "Enter angle number (e.g. 30 or 45)...",
+              "acceptedAnswers": ["30", "30 degrees", "45", "45 degrees"],
+              "explanation": "A shallow 30–45° blade angle creates a flap that peels back into a golden ear!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "se-u2",
+      "title": "Unit 2: Home Barista & Espresso Dial-In",
+      "desc": "Nail 1:2 extraction ratios, fix sour vs bitter shots, and steam silky milk.",
+      "nodes": [
+        {
+          "id": "se-2-1",
+          "title": "The 1:2 Ratio & Shot Timer",
+          "type": "lesson",
+          "icon": "☕",
+          "xp": 35,
+          "estMin": 5,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "se-2-1-s1",
+              "type": "flashcard_concept",
+              "badge": "Espresso Baseline",
+              "title": "18g In → 36g Out in ~28 Seconds",
+              "body": "Start every new bag of beans at a classic 1:2 ratio. Weigh dry grounds in, place a cup on the scale, and stop the pump around 36g liquid espresso.",
+              "highlight": "18g ground coffee → 36g espresso in 25–32s",
+              "bullets": [
+                "Too fast (<20s) & sour? Grind FINER.",
+                "Too slow (>38s) & harsh/bitter? Grind COARSER.",
+                "Always tamp level and firm until the coffee stops compressing."
+              ]
+            },
+            {
+              "id": "se-2-1-s2",
+              "type": "checklist_lab",
+              "title": "Pull & Time a Dial-In Shot",
+              "intro": "Run your prep steps and use the 28-second reference timer while pulling your shot:",
+              "durationSec": 28,
+              "items": [
+                { "id": "e1", "text": "Weigh 18g beans and grind into clean dry basket" },
+                { "id": "e2", "text": "Distribute evenly and tamp flat with level wrists" },
+                { "id": "e3", "text": "Start timer + pump together; watch for warm honey flow" },
+                { "id": "e4", "text": "Stop shot around 36g output and taste after stirring!" }
+              ]
+            },
+            {
+              "id": "se-2-1-s3",
+              "type": "multiple_choice",
+              "prompt": "Your shot gushed out 36g in 15 seconds and tastes sharply sour. What do you change?",
+              "options": [
+                { "id": "a", "label": "Grind finer to slow the water down" },
+                { "id": "b", "label": "Grind coarser to speed it up" },
+                { "id": "c", "label": "Pull less water next time" }
+              ],
+              "correctOptionId": "a",
+              "explanation": "A fast, sour shot is under-extracted. Grinding finer creates resistance and pulls sweet, balanced flavor."
+            }
+          ]
+        },
+        {
+          "id": "se-2-2",
+          "title": "Tasting Sour vs. Bitter",
+          "type": "form",
+          "icon": "👅",
+          "xp": 35,
+          "estMin": 5,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "se-2-2-s0",
+              "type": "flashcard_concept",
+              "badge": "Extraction Order",
+              "title": "Acids Extract First, Sugars Second, Bitters Last",
+              "body": "Hot pressurized water dissolves bright sour acids immediately, sweet caramelized sugars in the middle, and dry bitter compounds at the end.",
+              "highlight": "Sour (too short) → Sweet (balanced!) → Bitter (too long)",
+              "bullets": [
+                "Always stir your espresso with a spoon before tasting!",
+                "Crema tastes bitter on its own while syrupy sweetness sits underneath"
+              ]
+            },
+            {
+              "id": "se-2-2-s1",
+              "type": "match_pairs",
+              "prompt": "Match the taste diagnosis to the fix",
+              "pairs": [
+                { "id": "eb1", "left": "Sour / salty / thin", "right": "Under-extracted → Grind finer" },
+                { "id": "eb2", "left": "Dry / harsh / ashy bitter", "right": "Over-extracted → Grind coarser" },
+                { "id": "eb3", "left": "Sweet / syrupy / chocolatey", "right": "Balanced → Lock this setting!" }
+              ],
+              "explanation": "Your palate is the best dial-in tool on any espresso bar!"
+            },
+            {
+              "id": "se-2-2-s2",
+              "type": "fill_blank",
+              "prompt": "If your coffee dose is 20g, what is a standard 1:2 espresso output?",
+              "template": "20g in → ___ g out",
+              "choices": ["30", "36", "40", "50"],
+              "acceptedAnswers": ["40"],
+              "explanation": "20g × 2 = 40g liquid espresso!"
+            }
+          ]
+        },
+        {
+          "id": "se-2-3",
+          "title": "Unit 2 Boss: Silky Microfoam",
+          "type": "boss",
+          "icon": "❤️",
+          "xp": 60,
+          "estMin": 6,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "se-2-3-s1",
+              "type": "reorder",
+              "prompt": "Order the milk steaming sequence from start to pour",
+              "items": [
+                { "id": "m3", "label": "Submerge tip slightly to roll a smooth whirlpool until pitcher feels warm (~140°F)" },
+                { "id": "m1", "label": "Purge steam wand briefly to clear condensation" },
+                { "id": "m4", "label": "Wipe & purge wand, swirl pitcher to glossy wet-paint texture, and pour" },
+                { "id": "m2", "label": "Kiss surface with tip for 2–4 gentle paper-tearing 'tiss' sounds" }
+              ],
+              "correctOrder": ["m1", "m2", "m3", "m4"],
+              "explanation": "Purge → Stretch (paper-tearing) → Roll vortex → Wipe, swirl & pour!"
+            },
+            {
+              "id": "se-2-3-s2",
+              "type": "type_answer",
+              "prompt": "What should microfoam look like when swirled in the pitcher?",
+              "hint": "Two words: 'wet ___'",
+              "acceptedAnswers": ["wet paint", "glossy wet paint"],
+              "explanation": "Silky microfoam should look glossy and smooth like wet paint—with zero big soap bubbles!"
+            },
+            {
+              "id": "se-2-3-s3",
+              "type": "multiple_choice",
+              "prompt": "When should you stop steaming dairy milk so it tastes naturally sweet and doesn't scald?",
+              "options": [
+                { "id": "a", "label": "Right around 140°F / 60°C (just too hot to hold comfortably)" },
+                { "id": "b", "label": "200°F / 93°C (rolling boil)" },
+                { "id": "c", "label": "85°F / 30°C (barely warm)" }
+              ],
+              "correctOptionId": "a",
+              "explanation": "Around 140°F (60°C) lactose tastes sweetest before milk proteins denature and turn flat."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

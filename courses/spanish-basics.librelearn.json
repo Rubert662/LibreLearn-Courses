@@ -1,0 +1,534 @@
+{
+  "schemaVersion": "1.0",
+  "id": "spanish-basics",
+  "title": "Spanish Foundations",
+  "shortTitle": "Spanish",
+  "tagline": "Speak real travel & café Spanish with hover glosses, audio & mini-stories.",
+  "description": "Learn high-frequency Spanish from day one with hover-to-translate word hints, spoken audio, word-bank sentence building, listening drills, pair matching, and interactive café mini-stories.",
+  "topic": "languages",
+  "icon": "🇪🇸",
+  "mascot": "pip",
+  "theme": "navy",
+  "level": "Beginner",
+  "estMinPerNode": 6,
+  "niche": false,
+  "tags": ["Languages", "Audio TTS", "Hover Hints"],
+  "author": "LibreLearn Core",
+  "version": "1.1.0",
+  "mechanics": {
+    "dailyGuardrail": {
+      "enabled": false,
+      "idealMax": 5,
+      "warnAt": 5,
+      "label": "Daily Goal",
+      "reason": "Consistent 10-minute sessions beat cramming once a week."
+    }
+  },
+  "guide": [
+    {
+      "title": "Hover or Tap Underlined Words",
+      "body": "Inside lessons, any dotted-underlined word shows its instant meaning and pronunciation hint when you hover or tap it!"
+    },
+    {
+      "title": "Say It Out Loud",
+      "body": "Tap the speaker button on every card and repeat the phrase aloud. Your mouth muscle memory matters as much as your eyes."
+    },
+    {
+      "title": "Gendered Nouns Made Easy",
+      "body": "Most nouns ending in -o are masculine (el café) and most ending in -a are feminine (la mesa). Watch for exceptions like el agua and el día."
+    }
+  ],
+  "units": [
+    {
+      "id": "es-u1",
+      "title": "Unit 1: Greetings & Café Essentials",
+      "desc": "Say hello, introduce yourself, and order coffee like a local.",
+      "guidebook": [
+        { "title": "Key Phrases", "body": "Hola (Hello), Buenos días (Good morning), ¿Cómo estás? (How are you?), Un café, por favor (A coffee, please)." }
+      ],
+      "nodes": [
+        {
+          "id": "es-1-1",
+          "title": "First Greetings",
+          "type": "lesson",
+          "icon": "👋",
+          "xp": 25,
+          "estMin": 5,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "es-1-1-s1",
+              "type": "flashcard_concept",
+              "badge": "New Phrase",
+              "title": "Hola & Buenos días",
+              "body": "In Spanish, the letter H in Hola is completely silent—pronounce it 'OH-lah'. Use Buenos días until noon and Buenas tardes after!",
+              "highlight": "¡Hola! Buenos días.",
+              "audio": { "text": "¡Hola! Buenos días.", "lang": "es-ES" },
+              "glossary": {
+                "Hola": "Hello (OH-lah, silent H)",
+                "Buenos días": "Good morning",
+                "Buenas tardes": "Good afternoon"
+              },
+              "bullets": [
+                "Hola = Hello",
+                "Buenos días = Good morning",
+                "Buenas tardes = Good afternoon"
+              ],
+              "mascotSpeech": "Hover or tap underlined words anytime for instant meaning!"
+            },
+            {
+              "id": "es-1-1-s2",
+              "type": "multiple_choice",
+              "prompt": "How do you say 'Good morning' in Spanish?",
+              "audio": { "text": "Buenos días", "lang": "es-ES" },
+              "glossary": {
+                "Buenos días": "Good morning",
+                "Buenas noches": "Good night / evening",
+                "Muchas gracias": "Thank you very much"
+              },
+              "options": [
+                { "id": "a", "label": "Buenas noches", "sublabel": "Nighttime greeting" },
+                { "id": "b", "label": "Buenos días", "sublabel": "Morning greeting" },
+                { "id": "c", "label": "Muchas gracias", "sublabel": "Polite phrase" }
+              ],
+              "correctOptionId": "b",
+              "explanation": "'Buenos días' literally means 'good days' and is used for 'Good morning'."
+            },
+            {
+              "id": "es-1-1-s3",
+              "type": "match_pairs",
+              "prompt": "Tap the matching Spanish and English pairs",
+              "pairs": [
+                { "id": "p1", "left": "Hola", "right": "Hello" },
+                { "id": "p2", "left": "Gracias", "right": "Thank you" },
+                { "id": "p3", "left": "Por favor", "right": "Please" },
+                { "id": "p4", "left": "Adiós", "right": "Goodbye" }
+              ],
+              "explanation": "Awesome! Those four words are your core everyday politeness toolkit."
+            },
+            {
+              "id": "es-1-1-s4",
+              "type": "word_bank",
+              "prompt": "Translate this sentence",
+              "sourceText": "Hello, thank you very much.",
+              "glossary": {
+                "Hello": "Hola",
+                "thank you very much": "muchas gracias"
+              },
+              "correctTokens": ["Hola,", "muchas", "gracias."],
+              "distractors": ["buenos", "café", "adiós"],
+              "explanation": "'Muchas gracias' literally means 'many thanks' — thank you very much."
+            }
+          ]
+        },
+        {
+          "id": "es-1-2",
+          "title": "Ordering at a Café",
+          "type": "lesson",
+          "icon": "☕",
+          "xp": 30,
+          "estMin": 6,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "es-1-2-s1",
+              "type": "flashcard_concept",
+              "badge": "Café Phrase",
+              "title": "Quiero un café, por favor",
+              "body": "Quiero means 'I want'. Pair it with por favor to order politely anywhere in the Spanish-speaking world.",
+              "highlight": "Quiero un café con leche, por favor.",
+              "audio": { "text": "Quiero un café con leche, por favor.", "lang": "es-ES" },
+              "glossary": {
+                "Quiero": "I want (from querer)",
+                "café": "coffee",
+                "con leche": "with milk",
+                "por favor": "please"
+              },
+              "bullets": [
+                "un café = a coffee",
+                "con leche = with milk",
+                "agua = water"
+              ]
+            },
+            {
+              "id": "es-1-2-s2",
+              "type": "listening",
+              "prompt": "Listen carefully and pick what the customer ordered",
+              "audio": { "text": "Un café con leche, por favor.", "lang": "es-ES" },
+              "mode": "choice",
+              "options": [
+                { "id": "a", "label": "A tea with lemon" },
+                { "id": "b", "label": "A coffee with milk" },
+                { "id": "c", "label": "Two glasses of water" }
+              ],
+              "correctOptionId": "b",
+              "transcript": "Un café con leche, por favor.",
+              "explanation": "'Un café con leche' means a coffee with milk — a staple café order!"
+            },
+            {
+              "id": "es-1-2-s3",
+              "type": "word_bank",
+              "prompt": "Build the Spanish order",
+              "sourceText": "I want water, please.",
+              "audio": { "text": "Quiero agua, por favor.", "lang": "es-ES" },
+              "glossary": {
+                "I want": "Quiero",
+                "water": "agua",
+                "please": "por favor"
+              },
+              "correctTokens": ["Quiero", "agua,", "por", "favor."],
+              "distractors": ["leche", "tengo", "adiós"],
+              "explanation": "'Quiero agua, por favor' is clear, natural, and polite in any restaurant."
+            },
+            {
+              "id": "es-1-2-s4",
+              "type": "type_answer",
+              "prompt": "Type the Spanish word for 'coffee'",
+              "sourceText": "Un ___, por favor.",
+              "placeholder": "Type in Spanish...",
+              "acceptedAnswers": ["café", "cafe"],
+              "ignoreAccents": true,
+              "hint": "Starts with 'c' and has an accent on the e!",
+              "explanation": "'Café' takes an acute accent on the final é: café."
+            }
+          ]
+        },
+        {
+          "id": "es-1-3",
+          "title": "Who Are You? (Soy / Eres)",
+          "type": "lesson",
+          "icon": "🪪",
+          "xp": 30,
+          "estMin": 6,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "es-1-3-s1",
+              "type": "flashcard_concept",
+              "badge": "Grammar Snap",
+              "title": "Yo soy vs. Tú eres",
+              "body": "In Spanish you often drop yo (I) because the verb ending soy already tells everyone who is speaking!",
+              "highlight": "Soy Sofía. ¿Cómo te llamas?",
+              "audio": { "text": "Soy Sofía. ¿Cómo te llamas?", "lang": "es-ES" },
+              "glossary": {
+                "yo": "I (often omitted)",
+                "soy": "I am (permanent identity)",
+                "eres": "you are",
+                "Mucho gusto": "Nice to meet you"
+              },
+              "bullets": [
+                "Soy = I am",
+                "Eres = You are",
+                "Mucho gusto = Nice to meet you"
+              ]
+            },
+            {
+              "id": "es-1-3-s2",
+              "type": "fill_blank",
+              "prompt": "Complete the introduction",
+              "template": "Hola, ___ Carlos. Mucho gusto.",
+              "glossary": {
+                "Hola": "Hello",
+                "Mucho gusto": "Nice to meet you"
+              },
+              "choices": ["soy", "eres", "agua", "gracias"],
+              "acceptedAnswers": ["soy"],
+              "explanation": "Use 'soy' for 'I am' when introducing your name or identity."
+            },
+            {
+              "id": "es-1-3-s3",
+              "type": "match_pairs",
+              "prompt": "Match the Spanish pronouns & verbs",
+              "pairs": [
+                { "id": "m1", "left": "Yo soy", "right": "I am" },
+                { "id": "m2", "left": "Tú eres", "right": "You are" },
+                { "id": "m3", "left": "Mucho gusto", "right": "Nice to meet you" },
+                { "id": "m4", "left": "De nada", "right": "You're welcome" }
+              ],
+              "explanation": "Nice work pairing identity verbs and polite replies!"
+            },
+            {
+              "id": "es-1-3-s4",
+              "type": "type_answer",
+              "prompt": "Translate into Spanish: 'You're welcome'",
+              "placeholder": "Type 2 words...",
+              "acceptedAnswers": ["de nada"],
+              "ignoreAccents": true,
+              "hint": "Literally 'of nothing'",
+              "explanation": "'De nada' (literally 'of nothing') is the standard reply to 'Gracias'!"
+            }
+          ]
+        },
+        {
+          "id": "es-1-4",
+          "title": "Story: Morning at Café Sol",
+          "type": "story",
+          "icon": "📖",
+          "xp": 40,
+          "estMin": 6,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "es-1-4-s1",
+              "type": "dialogue",
+              "title": "A Busy Morning in Madrid",
+              "setting": "Café Sol, 8:30 AM",
+              "glossary": {
+                "desea": "would you like (formal)",
+                "pan": "bread / bread roll",
+                "Aquí tiene": "Here you go",
+                "tres": "three"
+              },
+              "messages": [
+                {
+                  "speaker": "Barista",
+                  "side": "left",
+                  "text": "¡Buenos días! ¿Qué desea?",
+                  "translation": "Good morning! What would you like?",
+                  "audio": { "text": "¡Buenos días! ¿Qué desea?", "lang": "es-ES" }
+                },
+                {
+                  "speaker": "Mateo",
+                  "side": "right",
+                  "text": "Hola. Quiero un café con leche y un pan, por favor.",
+                  "translation": "Hello. I want a coffee with milk and a bread roll, please.",
+                  "audio": { "text": "Hola. Quiero un café con leche y un pan, por favor.", "lang": "es-ES" }
+                },
+                {
+                  "speaker": "Barista",
+                  "side": "left",
+                  "text": "Aquí tiene. Son tres euros.",
+                  "translation": "Here you go. It is three euros.",
+                  "audio": { "text": "Aquí tiene. Son tres euros.", "lang": "es-ES" }
+                },
+                {
+                  "speaker": "Mateo",
+                  "side": "right",
+                  "text": "¡Muchas gracias!",
+                  "translation": "Thank you very much!",
+                  "audio": { "text": "¡Muchas gracias!", "lang": "es-ES" }
+                }
+              ],
+              "question": {
+                "prompt": "How much did Mateo's order cost?",
+                "options": [
+                  { "id": "a", "label": "Two euros" },
+                  { "id": "b", "label": "Three euros" },
+                  { "id": "c", "label": "Five euros" }
+                ],
+                "correctOptionId": "b",
+                "explanation": "The barista said 'Son tres euros' (It is three euros)."
+              }
+            },
+            {
+              "id": "es-1-4-s2",
+              "type": "word_bank",
+              "prompt": "Translate: 'Here you go, thank you.'",
+              "sourceText": "Here you go, thank you.",
+              "correctTokens": ["Aquí", "tiene,", "gracias."],
+              "distractors": ["agua", "adiós", "tres"],
+              "explanation": "'Aquí tiene' is a polite way servers say 'Here you go'."
+            },
+            {
+              "id": "es-1-4-s3",
+              "type": "multiple_choice",
+              "prompt": "What does 'pan' mean in the story?",
+              "options": [
+                { "id": "a", "label": "Bread", "icon": "🥖" },
+                { "id": "b", "label": "Milk", "icon": "🥛" },
+                { "id": "c", "label": "Sugar", "icon": "🧂" }
+              ],
+              "correctOptionId": "a",
+              "explanation": "'El pan' means bread in Spanish!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-u2",
+      "title": "Unit 2: Getting Around Town",
+      "desc": "Ask where places are, count 1–10, and handle polite directions.",
+      "nodes": [
+        {
+          "id": "es-2-1",
+          "title": "Where Is the Station?",
+          "type": "lesson",
+          "icon": "🗺️",
+          "xp": 35,
+          "estMin": 6,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "es-2-1-s1",
+              "type": "flashcard_concept",
+              "badge": "Travel Key",
+              "title": "¿Dónde está...?",
+              "body": "Use ¿Dónde está...? whenever you need to locate a place. Está comes from estar, which is always used for locations!",
+              "highlight": "Disculpe, ¿dónde está el metro?",
+              "audio": { "text": "Disculpe, ¿dónde está el metro?", "lang": "es-ES" },
+              "glossary": {
+                "Disculpe": "Excuse me (polite)",
+                "dónde": "where",
+                "está": "is (location)",
+                "el baño": "the bathroom"
+              },
+              "bullets": [
+                "Disculpe = Excuse me (formal)",
+                "¿Dónde está...? = Where is...?",
+                "el baño = the bathroom"
+              ]
+            },
+            {
+              "id": "es-2-1-s2",
+              "type": "fill_blank",
+              "prompt": "Fill in the location question",
+              "template": "Disculpe, ¿___ está el baño?",
+              "glossary": {
+                "Disculpe": "Excuse me",
+                "el baño": "the bathroom"
+              },
+              "choices": ["dónde", "cuánto", "quiero", "buenos"],
+              "acceptedAnswers": ["dónde", "donde"],
+              "explanation": "'¿Dónde está...?' asks 'Where is...?' for any place or object."
+            },
+            {
+              "id": "es-2-1-s3",
+              "type": "listening",
+              "prompt": "Tap Listen and type what you hear in Spanish",
+              "audio": { "text": "Dónde está el hotel", "lang": "es-ES" },
+              "mode": "type",
+              "acceptedAnswers": ["dónde está el hotel", "donde esta el hotel", "¿dónde está el hotel?"],
+              "transcript": "¿Dónde está el hotel?",
+              "explanation": "'¿Dónde está el hotel?' means 'Where is the hotel?'"
+            }
+          ]
+        },
+        {
+          "id": "es-2-2",
+          "title": "Directions & Numbers",
+          "type": "lesson",
+          "icon": "🧭",
+          "xp": 35,
+          "estMin": 6,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "es-2-2-s0",
+              "type": "flashcard_concept",
+              "badge": "Navigation",
+              "title": "Left, Right & Straight Ahead",
+              "body": "Master these three direction phrases plus uno–cuatro (1–4) so street directions make instant sense.",
+              "highlight": "Todo recto → A la izquierda / derecha",
+              "audio": { "text": "Todo recto, a la izquierda, a la derecha", "lang": "es-ES" },
+              "glossary": {
+                "Todo recto": "Straight ahead",
+                "a la izquierda": "to the left",
+                "a la derecha": "to the right",
+                "cerca": "nearby / close"
+              },
+              "bullets": [
+                "todo recto = straight ahead",
+                "a la izquierda = to the left",
+                "a la derecha = to the right"
+              ]
+            },
+            {
+              "id": "es-2-2-s1",
+              "type": "match_pairs",
+              "prompt": "Match the directions and positions",
+              "pairs": [
+                { "id": "d1", "left": "a la derecha", "right": "to the right" },
+                { "id": "d2", "left": "a la izquierda", "right": "to the left" },
+                { "id": "d3", "left": "todo recto", "right": "straight ahead" },
+                { "id": "d4", "left": "cerca", "right": "nearby / close" }
+              ],
+              "explanation": "Great! Those four phrases cover 90% of walking directions."
+            },
+            {
+              "id": "es-2-2-s2",
+              "type": "reorder",
+              "prompt": "Order the Spanish numbers from smallest to largest",
+              "items": [
+                { "id": "n3", "label": "tres" },
+                { "id": "n1", "label": "uno" },
+                { "id": "n4", "label": "cuatro" },
+                { "id": "n2", "label": "dos" }
+              ],
+              "correctOrder": ["n1", "n2", "n3", "n4"],
+              "explanation": "uno (1), dos (2), tres (3), cuatro (4)!"
+            },
+            {
+              "id": "es-2-2-s3",
+              "type": "word_bank",
+              "prompt": "Translate: 'The museum is nearby.'",
+              "sourceText": "The museum is nearby.",
+              "correctTokens": ["El", "museo", "está", "cerca."],
+              "distractors": ["soy", "lejos", "agua"],
+              "explanation": "Locations always use 'está': 'El museo está cerca.'"
+            }
+          ]
+        },
+        {
+          "id": "es-2-3",
+          "title": "Unit 2 Boss: City Explorer",
+          "type": "boss",
+          "icon": "👑",
+          "xp": 60,
+          "estMin": 7,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "es-2-3-s1",
+              "type": "dialogue",
+              "title": "Finding the Train Station",
+              "setting": "Plaza Mayor",
+              "glossary": {
+                "estación": "train/bus station",
+                "luego": "then / afterwards",
+                "lejos": "far",
+                "muy": "very"
+              },
+              "messages": [
+                { "speaker": "Ana", "side": "right", "text": "Disculpe, ¿dónde está la estación?", "translation": "Excuse me, where is the station?", "audio": { "text": "Disculpe, ¿dónde está la estación?", "lang": "es-ES" } },
+                { "speaker": "Local", "side": "left", "text": "Todo recto, y luego a la izquierda.", "translation": "Straight ahead, and then to the left.", "audio": { "text": "Todo recto, y luego a la izquierda.", "lang": "es-ES" } },
+                { "speaker": "Ana", "side": "right", "text": "¿Está lejos?", "translation": "Is it far?", "audio": { "text": "¿Está lejos?", "lang": "es-ES" } },
+                { "speaker": "Local", "side": "left", "text": "No, está muy cerca.", "translation": "No, it is very close.", "audio": { "text": "No, está muy cerca.", "lang": "es-ES" } }
+              ],
+              "question": {
+                "prompt": "Which way should Ana turn after walking straight?",
+                "options": [
+                  { "id": "a", "label": "To the right (a la derecha)" },
+                  { "id": "b", "label": "To the left (a la izquierda)" },
+                  { "id": "c", "label": "Turn back" }
+                ],
+                "correctOptionId": "b",
+                "explanation": "'Todo recto, y luego a la izquierda' means straight ahead, then to the left!"
+              }
+            },
+            {
+              "id": "es-2-3-s2",
+              "type": "type_answer",
+              "prompt": "Type 'Thank you very much' in Spanish",
+              "acceptedAnswers": ["muchas gracias"],
+              "ignoreAccents": true,
+              "explanation": "'Muchas gracias' — you completed Spanish Foundations!"
+            },
+            {
+              "id": "es-2-3-s3",
+              "type": "multiple_choice",
+              "prompt": "Which verb do you use in Spanish for locations?",
+              "options": [
+                { "id": "a", "label": "estar (está)", "sublabel": "Locations & states" },
+                { "id": "b", "label": "ser (es)", "sublabel": "Identity & origin" },
+                { "id": "c", "label": "tener (tiene)", "sublabel": "Possession" }
+              ],
+              "correctOptionId": "a",
+              "explanation": "Remember the rhyme: 'How you feel and where you are, always use the verb ESTAR.'"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

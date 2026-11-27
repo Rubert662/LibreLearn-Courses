@@ -1,0 +1,449 @@
+{
+  "schemaVersion": "1.0",
+  "id": "abs",
+  "title": "Get Abs Course",
+  "shortTitle": "Get Abs",
+  "tagline": "Carve deep core definition, lower abs & rock-solid stability.",
+  "description": "Train upper abs, lower abs, obliques, and deep transverse core cleanly with zero neck strain, built-in hold timers, and smart rep adaptation.",
+  "topic": "fitness",
+  "icon": "🍫",
+  "mascot": "reppy",
+  "theme": "green",
+  "level": "Beginner",
+  "estMinPerNode": 7,
+  "niche": false,
+  "tags": ["Body Target", "Home Friendly", "Adaptive"],
+  "author": "OpenLearn Core",
+  "version": "1.0.0",
+  "mechanics": {
+    "dailyGuardrail": {
+      "enabled": true,
+      "idealMax": 2,
+      "warnAt": 2,
+      "label": "Daily Recovery",
+      "reason": "Your abs are muscles just like biceps. Doing 500 sloppy crunches daily causes hip-flexor tightness, not definition. 1–2 focused nodes/day wins."
+    },
+    "variants": [
+      { "id": "bodyweight", "label": "Bodyweight Only", "icon": "🏠", "subtitle": "Mat & floor moves" },
+      { "id": "dumbbells", "label": "Dumbbells / Plate", "icon": "🏋️", "subtitle": "Weighted core resistance" }
+    ],
+    "adaptiveDifficulty": {
+      "enabled": true,
+      "min": 0.6,
+      "max": 1.8,
+      "default": 1.0
+    }
+  },
+  "guide": [
+    {
+      "title": "Stop Pulling Your Neck",
+      "body": "Abs work by curling your ribcage toward your pelvis—not lifting your head. Exhale sharply at the top of every rep to double the contraction."
+    },
+    {
+      "title": "Train All 3 Layers",
+      "body": "This course hits upper abs (flexion), lower abs (pelvic curl), obliques (rotation), and transverse abs (flat stomach bracing)."
+    },
+    {
+      "title": "Why < 3 Nodes/Day?",
+      "body": "Doing 500 sloppy crunches daily causes hip-flexor tightness, not definition. 1 focused node/day beats mindless volume."
+    },
+    {
+      "title": "The Breath Trick",
+      "body": "Blow all air out through pursed lips ('shhhh') as you crunch. You will instantly feel deep abdominal ridges light up."
+    }
+  ],
+  "units": [
+    {
+      "id": "ab-u1",
+      "title": "Unit 1: Core Lock & Lower Abs",
+      "desc": "Build zero-back-pain core tension & wake up stubborn lower abs.",
+      "nodes": [
+        {
+          "id": "ab-1-1",
+          "title": "Pelvic Tilt & Bracing",
+          "type": "lesson",
+          "icon": "⚡",
+          "xp": 30,
+          "estMin": 6,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "ab-1-1-s0",
+              "type": "flashcard_concept",
+              "badge": "Core Secret",
+              "title": "Exhale 'Shhhh' to Lock Your Abs",
+              "body": "Before every rep, glue your lower back flat to the floor and blow air out through pursed lips. That instantly engages the deep transverse corset around your waist.",
+              "highlight": "Ribs down + Posterior Pelvic Tilt = Zero lower-back pain",
+              "tip": "Never yank behind your head—float fingertips lightly beside your temples.",
+              "mascotSpeech": "Ready to wake up your deep core? Let's keep every rep crisp!"
+            },
+            {
+              "id": "ab-1-1-s1",
+              "type": "workout_checkin",
+              "muscle": "Deep Core",
+              "mode": "reps",
+              "baseVal": 12,
+              "sets": 2,
+              "tempo": "3s extend",
+              "defaultVariant": {
+                "name": "Dead Bug (Exhale Press)",
+                "cues": [
+                  "Lie on back and crush your lower back flat against the floor.",
+                  "Extend opposite arm & leg slowly while exhaling 'shhh'.",
+                  "Stop extending the second your lower back wants to arch."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Weighted Dead Bug",
+                  "cues": [
+                    "Hold a light dumbbell overhead with both hands while extending legs.",
+                    "Keep lower back glued flat to the floor the entire set.",
+                    "Exhale sharply as each leg lowers."
+                  ]
+                }
+              },
+              "regression": "Keep knees bent and simply tap one heel to the floor at a time."
+            },
+            {
+              "id": "ab-1-1-s2",
+              "type": "workout_checkin",
+              "muscle": "Upper Abs",
+              "mode": "reps",
+              "baseVal": 14,
+              "sets": 2,
+              "tempo": "1s exhale pause",
+              "defaultVariant": {
+                "name": "Curl-Up Crunch (Ribs to Hips)",
+                "cues": [
+                  "Hands lightly beside temples—never yank your neck.",
+                  "Curl shoulder blades off the mat by folding ribs toward hips.",
+                  "Exhale completely and pause 1 full second at the top."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Plate / Dumbbell Crunch",
+                  "cues": [
+                    "Hold dumbbell straight up toward ceiling.",
+                    "Press weight vertically toward the sky by curling shoulder blades up.",
+                    "Pause 1 second at peak contraction, lower slowly."
+                  ]
+                }
+              },
+              "regression": "Reach hands straight forward toward knees for lighter leverage."
+            },
+            {
+              "id": "ab-1-1-s3",
+              "type": "workout_checkin",
+              "muscle": "Full Core",
+              "mode": "time",
+              "baseVal": 25,
+              "sets": 2,
+              "tempo": "Active squeeze",
+              "defaultVariant": {
+                "name": "Forearm RKC Plank",
+                "cues": [
+                  "Don't just hang out—pull elbows back toward toes without moving them.",
+                  "Squeeze glutes and tuck tailbone slightly under.",
+                  "25 seconds of active tension beats 2 minutes of sloppy planking!"
+                ]
+              },
+              "regression": "Drop knees gently to floor while still pulling elbows toward knees."
+            }
+          ]
+        },
+        {
+          "id": "ab-1-2",
+          "title": "Lower Ab Igniter",
+          "type": "lesson",
+          "icon": "🔥",
+          "xp": 35,
+          "estMin": 7,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "ab-1-2-s1",
+              "type": "workout_checkin",
+              "muscle": "Lower Abs",
+              "mode": "reps",
+              "baseVal": 12,
+              "sets": 2,
+              "tempo": "3s lower",
+              "defaultVariant": {
+                "name": "Reverse Crunch (Slow Curl)",
+                "cues": [
+                  "Hands flat on floor beside hips, knees bent 90 degrees.",
+                  "Curl your tailbone UP off the floor toward your ribs—no swinging!",
+                  "Lower hips vertebra by vertebra for 3 full seconds."
+                ]
+              },
+              "regression": "Do tiny 2-inch pelvic lifts with feet hovering closer to glutes."
+            },
+            {
+              "id": "ab-1-2-s2",
+              "type": "workout_checkin",
+              "muscle": "Lower Abs",
+              "mode": "reps",
+              "baseVal": 16,
+              "sets": 2,
+              "tempo": "Controlled",
+              "defaultVariant": {
+                "name": "Alternating Heel Taps",
+                "cues": [
+                  "Knees stacked over hips at 90 degrees, lower back flat.",
+                  "Lower one heel softly to touch the floor, then lift with lower abs.",
+                  "Alternate left and right without letting your back arch."
+                ]
+              },
+              "regression": "Keep the tap closer to your butt to shorten the lever."
+            },
+            {
+              "id": "ab-1-2-s3",
+              "type": "workout_checkin",
+              "muscle": "Full Six-Pack",
+              "mode": "time",
+              "baseVal": 25,
+              "sets": 2,
+              "tempo": "Steady burn",
+              "defaultVariant": {
+                "name": "Tucked Hollow Hold",
+                "cues": [
+                  "Press lower back flat, lift shoulder blades, tuck knees over hips.",
+                  "Reach arms straight past your hips with palms down.",
+                  "Hold rock solid and breathe through your nose."
+                ]
+              },
+              "regression": "Hold lightly behind your thighs if neck begins to tire."
+            }
+          ]
+        },
+        {
+          "id": "ab-1-3",
+          "title": "Oblique Side-Line Sculpt",
+          "type": "form",
+          "icon": "⚔️",
+          "xp": 35,
+          "estMin": 7,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "ab-1-3-s1",
+              "type": "workout_checkin",
+              "muscle": "Obliques & Abs",
+              "mode": "reps",
+              "baseVal": 14,
+              "sets": 2,
+              "tempo": "2s hold each side",
+              "defaultVariant": {
+                "name": "Slow-Mo Bicycle Crunches",
+                "cues": [
+                  "Rotate your armpit—not just elbow—toward opposite knee.",
+                  "Extend the other leg long and low with toes pointed.",
+                  "Pause 2 full seconds on EVERY twist. Zero speed-cheating!"
+                ]
+              },
+              "regression": "Keep the extended leg higher (45 degrees) to ease lower-back load."
+            },
+            {
+              "id": "ab-1-3-s2",
+              "type": "workout_checkin",
+              "muscle": "Side Waist",
+              "mode": "reps",
+              "baseVal": 10,
+              "sets": 2,
+              "tempo": "Crisp lift",
+              "defaultVariant": {
+                "name": "Side Plank Hip Dips",
+                "cues": [
+                  "Forearm side plank with elbow right under shoulder.",
+                  "Tap bottom hip lightly toward floor, then drive high squeezing oblique.",
+                  "Complete reps on BOTH left & right sides."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Weighted Side Plank Hold",
+                  "cues": [
+                    "Forearm side plank resting a light dumbbell on top hip.",
+                    "Dip hip down 3 inches and drive back up cleanly.",
+                    "Complete reps on BOTH left & right sides."
+                  ]
+                }
+              },
+              "regression": "Bend bottom knee to 90 degrees on the floor for support."
+            },
+            {
+              "id": "ab-1-3-s3",
+              "type": "workout_checkin",
+              "muscle": "Obliques",
+              "mode": "reps",
+              "baseVal": 20,
+              "sets": 2,
+              "tempo": "Tight side-bend",
+              "defaultVariant": {
+                "name": "Penguin Ankle Touches",
+                "cues": [
+                  "Lie on back, knees bent, shoulder blades lifted slightly off floor.",
+                  "Crunch sideways to tap right heel, then glide left to tap left heel.",
+                  "Keep chin tucked gently like holding an apple under it."
+                ]
+              },
+              "regression": "Slide feet slightly closer to your glutes for easier reach."
+            }
+          ]
+        },
+        {
+          "id": "ab-1-4",
+          "title": "No-Rest Core Circuit",
+          "type": "challenge",
+          "icon": "⚡",
+          "xp": 45,
+          "estMin": 8,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "ab-1-4-s1",
+              "type": "workout_checkin",
+              "muscle": "Upper Abs",
+              "mode": "reps",
+              "baseVal": 14,
+              "sets": 2,
+              "tempo": "Reach high",
+              "defaultVariant": {
+                "name": "Toe-Reach Crunches",
+                "cues": [
+                  "Legs straight up toward ceiling (slight knee bend is fine).",
+                  "Reach fingertips straight up past your toes, lifting shoulder blades.",
+                  "Lower halfway—keep tension on your abs the entire set!"
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Dumbbell Toe-Reach Crunch",
+                  "cues": [
+                    "Hold one dumbbell with both hands, legs vertical.",
+                    "Drive the weight straight up toward your shoelaces.",
+                    "Pause 1 second at top before lowering with control."
+                  ]
+                }
+              },
+              "regression": "Bend knees slightly to ease hamstring tightness."
+            },
+            {
+              "id": "ab-1-4-s2",
+              "type": "workout_checkin",
+              "muscle": "Lower Abs",
+              "mode": "time",
+              "baseVal": 25,
+              "sets": 2,
+              "tempo": "Flat lower back",
+              "defaultVariant": {
+                "name": "Low Flutter Kicks",
+                "cues": [
+                  "Hands tucked lightly under glutes if needed to keep back flat.",
+                  "Small, crisp scissor kicks 6–10 inches off the floor.",
+                  "Keep abs braced hard and breathe rhythmically."
+                ]
+              },
+              "regression": "Raise legs higher to 45 degrees if your lower back lifts off the mat."
+            },
+            {
+              "id": "ab-1-4-s3",
+              "type": "workout_checkin",
+              "muscle": "Full Core",
+              "mode": "reps",
+              "baseVal": 16,
+              "sets": 2,
+              "tempo": "Pause at chest",
+              "defaultVariant": {
+                "name": "Slow Mountain Climbers",
+                "cues": [
+                  "Strong high plank, hands stacked under shoulders.",
+                  "Drive knee slowly toward chest, round lower back slightly & pause 1s.",
+                  "Keep hips low—don't bounce your butt up!"
+                ]
+              },
+              "regression": "Place hands on a sturdy bench or couch to elevate your torso."
+            }
+          ]
+        },
+        {
+          "id": "ab-1-5",
+          "title": "Unit 1 Boss: Core Armor",
+          "type": "boss",
+          "icon": "👑",
+          "xp": 60,
+          "estMin": 9,
+          "status": "complete",
+          "steps": [
+            {
+              "id": "ab-1-5-s1",
+              "type": "workout_checkin",
+              "muscle": "Full Six-Pack",
+              "mode": "reps",
+              "baseVal": 12,
+              "sets": 2,
+              "tempo": "Balanced pause",
+              "defaultVariant": {
+                "name": "Tuck-Up V-Crunches",
+                "cues": [
+                  "Start in hollow body, snap knees and chest together into a tight tuck.",
+                  "Balance on sit-bones for 1 beat, then unfold slowly back to hollow.",
+                  "Keep control—never flop down onto your back."
+                ]
+              },
+              "variants": {
+                "dumbbells": {
+                  "name": "Weighted Sit-Up / Tuck",
+                  "cues": [
+                    "Hold dumbbell at chest, curl torso smoothly up to knees.",
+                    "Lower slowly over 3 full seconds, one vertebra at a time.",
+                    "Keep feet anchored without yanking your neck."
+                  ]
+                }
+              },
+              "regression": "Place fingertips lightly behind hips on the floor for balance."
+            },
+            {
+              "id": "ab-1-5-s2",
+              "type": "workout_checkin",
+              "muscle": "Lower Abs",
+              "mode": "reps",
+              "baseVal": 10,
+              "sets": 2,
+              "tempo": "3s down",
+              "defaultVariant": {
+                "name": "Leg Lowers (3s Descent)",
+                "cues": [
+                  "Legs straight up at 90 degrees, lower back glued to mat.",
+                  "Lower legs slowly over 3 seconds just until back feels like lifting.",
+                  "Pull back up smoothly using your lower abs."
+                ]
+              },
+              "regression": "Lower one leg at a time instead of both together."
+            },
+            {
+              "id": "ab-1-5-s3",
+              "type": "workout_checkin",
+              "muscle": "Deep Core",
+              "mode": "reps",
+              "baseVal": 12,
+              "sets": 2,
+              "tempo": "Glide smooth",
+              "defaultVariant": {
+                "name": "Plank Body Saw",
+                "cues": [
+                  "Forearm plank, rock body forward over elbows then push back.",
+                  "Only move 3–4 inches—keep hips completely level!",
+                  "Massive deep-ab burner."
+                ]
+              },
+              "regression": "Hold a rock-solid standard RKC forearm plank instead."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
